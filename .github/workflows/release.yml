@@ -1,0 +1,26 @@
+# Publishes the files of download/ as a GitHub release, so every installed Ȥrk updates itself.
+# Runs when download/latest.json changes (a new version), or by hand from the Actions tab.
+name: Publier la version
+on:
+  push:
+    branches: [main]
+    paths: ["download/latest.json"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Release zrk-v<version> with every file of download/
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          V=$(jq -r .version download/latest.json)
+          TAG="zrk-v$V"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" download/* --clobber
+          else
+            gh release create "$TAG" download/* --title "Ȥrk $V" --notes "$(jq -r .notes download/latest.json)" --latest
+          fi

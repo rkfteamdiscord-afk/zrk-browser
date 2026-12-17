@@ -1,119 +1,180 @@
 <div align="center">
 
-# Ȥrk
+<img src="images/banner.svg" alt="Ȥrk, le navigateur cosmique" width="100%" />
 
-### Le navigateur cosmique, ultra léger, fait pour toi.
+### [⬇️ Windows](download/Zrk-Setup-windows-x64.exe?raw=true) · [🐧 Linux](#-linux) · 🍎 macOS : bientôt
 
-**Windows 10 / 11 · installeur de 6,5 Mo · moteur Chromium (WebView2) · écrit en Rust**
-
-### [⬇️ Télécharger Ȥrk pour Windows](download/Zrk-Setup-0.1.0.exe?raw=true)
-
-<sub>Version 0.1.0 · gratuit · sans compte · par <a href="https://varhex.com">Ȥrk Team</a></sub>
+<sub>Version 0.2.0 · gratuit · sans compte · mises à jour automatiques · par <a href="https://varhex.com">Ȥrk Team</a></sub>
 
 <br />
 
-<img src="images/accueil.jpg" alt="La page d'accueil de Ȥrk : ciel cosmique animé, planètes, île dynamique qui affiche la musique en cours" width="100%" />
+![App Store : bientôt](https://img.shields.io/badge/App_Store-bientôt-7b5cff?style=for-the-badge&logo=apple&logoColor=white)
+![Google Play : bientôt](https://img.shields.io/badge/Google_Play-bientôt-ff4fa0?style=for-the-badge&logo=googleplay&logoColor=white)
+![Meta Quest Store : bientôt](https://img.shields.io/badge/Meta_Quest_Store-bientôt-2fb6ff?style=for-the-badge&logo=meta&logoColor=white)
+![Microsoft Store : bientôt](https://img.shields.io/badge/Microsoft_Store-bientôt-9a6bff?style=for-the-badge)
 
-<sub>Aperçu de l'interface (données d'exemple)</sub>
+<br /><br />
+
+<img src="images/accueil.jpg" alt="La page d'accueil de Ȥrk avec ses outils fléchés : onglets, Retour, barre d'adresse, île dynamique, assistant IA, Ȥrk Drop, réglages, menu et widgets" width="100%" />
+
+<sub>Captures de l'interface de Ȥrk, avec des données d'exemple</sub>
 
 </div>
 
 ---
 
-## Ce qui change par rapport aux autres navigateurs
+## 🌌 Ce qui change par rapport aux autres navigateurs
 
 | | **Ȥrk** | Chrome | Edge | Opera GX | Brave |
 |---|:---:|:---:|:---:|:---:|:---:|
-| Installeur léger : utilise le moteur déjà présent dans Windows | ✅ 6,5 Mo | ❌ | intégré à Windows | ❌ | ❌ |
-| Bloqueur de pubs et de traqueurs intégré | ✅ | ❌ | ❌ | ✅ | ✅ |
+| **Mode immersif cinéma** quand une vidéo démarre (avec une planète qui explose) | ✅ | ❌ | ❌ | ❌ | ❌ |
+| **Messages de tes réseaux** (WhatsApp, Instagram, TikTok, Snap…) **résumés par l'IA** | ✅ | ❌ | ❌ | messageries dans la barre | ❌ |
 | **Île dynamique** (musique, téléchargements, minuteur, caméra/micro) | ✅ | ❌ | ❌ | ❌ | ❌ |
 | **Partage entre appareils sans compte ni cloud** | ✅ Ȥrk Drop | compte Google | compte Microsoft | via Opera | ❌ |
+| Installeur léger : utilise le moteur déjà présent dans Windows | ✅ 7 Mo | ❌ | intégré à Windows | ❌ | ❌ |
+| Bloqueur de pubs et de traqueurs intégré | ✅ | ❌ | ❌ | ✅ | ✅ |
 | Fond animé (planètes, étoiles filantes) et sons | ✅ | ❌ | ❌ | ✅ | ❌ |
 
 <sub>Comparaison des versions standard, sans extensions, à notre connaissance en décembre 2026.</sub>
 
-**Compatible avec tous tes sites** : Ȥrk affiche les pages avec WebView2, le moteur Chromium
-de Microsoft Edge. YouTube, Netflix, Discord, Twitch, Google Docs, les jeux web… tout ce qui
-marche dans Chrome ou Edge marche dans Ȥrk. Ȥrk n'embarque pas une deuxième copie de Chromium :
-c'est pour ça que l'installeur ne pèse que quelques mégaoctets.
+**Compatible avec tous tes sites** : sur Windows, Ȥrk affiche les pages avec WebView2, le moteur
+Chromium de Microsoft Edge. YouTube, Netflix, Discord, Twitch, Google Docs, les jeux web… tout ce
+qui marche dans Chrome ou Edge marche dans Ȥrk, sans embarquer une deuxième copie de Chromium.
 
 ---
 
-## Les fonctions
+## 🎬 Mode immersif cinéma
 
-### 🏝️ Île dynamique
-Comme sur l'iPhone : une petite pilule en haut de la fenêtre affiche la musique qui joue dans
-n'importe quel onglet (pause, suivant, précédent), les téléchargements, un minuteur, et allume
-un point quand un site utilise ta caméra ou ton micro. Couleur, taille et position se règlent.
+Une vidéo démarre ? Ȥrk te propose de passer en **mode immersif**. Tu dis oui : une énorme
+planète traverse l'écran et **explose ta page**, puis la salle s'éteint. Il ne reste que la
+vidéo, avec des fauteuils de cinéma devant toi. Même explosion quand tu passes une vidéo en plein
+écran. `Échap` pour rallumer.
 
-### 📡 Ȥrk Drop : partage instantané, chiffré, sans compte
-Envoie des fichiers, du texte ou un lien à un autre ordinateur qui a Ȥrk, sur le même réseau.
-Pas de QR code, pas de compte, pas de cloud : les appareils autour apparaissent comme des
-planètes sur un radar, tu glisses, l'autre reçoit une notification et accepte.
+<table>
+<tr>
+<td width="50%"><img src="images/explosion.gif" alt="La planète arrive, percute la page et l'explose en morceaux" width="100%" /></td>
+<td width="50%"><img src="images/cinema.jpg" alt="Le mode cinéma : tout est sombre autour de la vidéo, avec des fauteuils rouges" width="100%" /></td>
+</tr>
+<tr>
+<td align="center"><sub>L'explosion (animée)</sub></td>
+<td align="center"><sub>La salle de cinéma autour de la vidéo</sub></td>
+</tr>
+</table>
+
+## 🔔 Tes réseaux dans Ȥrk, résumés par l'IA
+
+Connecte **WhatsApp, Instagram, TikTok, Snapchat, Messenger, Discord, Telegram, X et Gmail** : ils
+restent ouverts en onglets épinglés, et chaque message s'affiche dans Ȥrk avec **la personne, ce
+qu'elle t'a envoyé et sur quel réseau**, plus un **résumé par l'IA** quand l'assistant est activé.
+- Navigation normale : la notification apparaît **en haut à gauche**.
+- Plein écran : une **petite** notification **en haut à droite**, sans te sortir de ta vidéo.
+- Mode cinéma : une mini notification discrète.
+
+<img src="images/notifications.jpg" alt="Une notification WhatsApp de Paul avec le bouton Ouvrir, et la proposition de passer en mode immersif" width="100%" />
+
+## 🪐 Premier lancement : un film interactif, puis ta configuration
+
+À la première ouverture, un petit film présente Ȥrk (il avance tout seul, ou avec les flèches),
+puis tu configures tout en quelques clics : **la langue (68 langues)**, les couleurs et le thème,
+tes réseaux, les fonctions, l'import depuis ton ancien navigateur. La petite planète IA de Ȥrk te
+guide… jusqu'à ce qu'une autre planète lui mette une gifle pour qu'elle arrête de t'embêter. 😄
+
+<table>
+<tr>
+<td width="50%"><img src="images/film.jpg" alt="Le film d'accueil avec la petite planète Ȥrk qui fait la visite" width="100%" /></td>
+<td width="50%"><img src="images/langues.jpg" alt="Le choix parmi 68 langues" width="100%" /></td>
+</tr>
+<tr>
+<td width="50%"><img src="images/reseaux.jpg" alt="Le choix des réseaux à connecter" width="100%" /></td>
+<td width="50%"><img src="images/gifle.jpg" alt="Une planète en colère gifle la petite planète Ȥrk : PAF !" width="100%" /></td>
+</tr>
+</table>
+
+<sub>Les langues autres que le français et l'anglais sont traduites automatiquement ; quelques textes restent en anglais.</sub>
+
+## ⚙️ Tout se règle
+
+Thème (10 thèmes : Verre liquide, Cosmos, Néon, Matrix…), couleurs, fond d'écran image ou vidéo,
+île dynamique, onglets en haut ou sur le côté, IA, réseaux, sons, mode immersif, vie privée,
+mots de passe, mods par site, extensions Chrome… et un code `ZRK1:` pour partager ton setup.
+
+<img src="images/reglages.jpg" alt="La page des réglages de Ȥrk et ses sections" width="100%" />
+
+## ⚡ Actions rapides dans la barre d'adresse
+
+Tape `>` pour voir toutes les actions : mode lecture, écran partagé, mode zen, capture, Ȥrk Drop,
+fenêtre privée, historique, mots de passe…
+
+<img src="images/actions.jpg" alt="La liste des actions de Ȥrk dans la barre d'adresse" width="100%" />
+
+## 📡 Ȥrk Drop : partage instantané, chiffré, sans compte
+
+Envoie des fichiers, du texte ou un lien à un autre ordinateur qui a Ȥrk, sur le même réseau. Les
+appareils autour apparaissent comme des planètes sur un radar ; l'autre accepte, et c'est envoyé.
 Chiffré de bout en bout (Noise, ChaCha20-Poly1305), avec un code à 6 chiffres pour vérifier.
 
 <img src="images/zrk-drop.jpg" alt="Ȥrk Drop : le radar cosmique des appareils autour de soi" width="100%" />
 
-### ⚡ Actions rapides dans la barre d'adresse
-Tape « zen », « capture », « mots de passe »… ou juste `>` pour voir toutes les actions de Ȥrk,
-directement depuis la barre d'adresse, sans menus.
+## 📖 Mode lecture avec voix
 
-<img src="images/actions.jpg" alt="Les actions de Ȥrk dans la barre d'adresse" width="100%" />
-
-### 📖 Mode lecture avec voix
-`F9` ou `Ctrl+Alt+R` : le texte de la page seul, en grand, sans pubs ni menus. Le bouton
-« Écouter » te le lit à voix haute, paragraphe par paragraphe.
+`F9` ou `Ctrl+Alt+R` : le texte de la page seul, en grand, sans pubs ni menus. « Écouter » te le
+lit à voix haute.
 
 <img src="images/lecture.jpg" alt="Le mode lecture de Ȥrk" width="100%" />
 
-### Et aussi
-- **Écran partagé** : deux onglets côte à côte, avec une barre à glisser pour régler la largeur.
-- **Mode zen** (`Ctrl+Maj+F`) : toutes les barres disparaissent, la page prend tout l'écran.
-- **Capture d'écran** (`Ctrl+Maj+S`) : sélectionne une zone, copie-la ou enregistre-la.
-- **Gestes de la souris** : clic droit maintenu ← précédent, → suivant, ↓ nouvel onglet,
-  ↑↓ recharger, ↓→ fermer l'onglet.
-- **Sons cosmiques** : petits sons quand tu ouvres ou fermes un onglet (désactivables).
-- **Vidéos en plein écran** : la vidéo prend vraiment toute la fenêtre.
-- **Import en un clic** depuis Chrome, Edge, Opera GX, Brave, Vivaldi et Firefox (favoris et
-  onglets ouverts), et import des mots de passe (fichier CSV exporté par ton navigateur).
-- **Gestionnaire de mots de passe chiffré** : Ȥrk propose de les enregistrer et les remplit d'un clic.
-- **Assistant IA** (`Ctrl+Maj+A`) qui lit la page pour te répondre : gratuit sans clé, 100 % local
-  avec Ollama, ou avec ta clé Groq, OpenAI ou Anthropic.
-- **Onglets en veille** : les onglets que tu n'utilises pas libèrent leur mémoire tout seuls.
-- **Personnalisation totale** : 10 thèmes (Verre liquide, Cosmos, Néon, Matrix…), couleurs, fond
-  d'écran image ou vidéo, onglets en haut ou sur le côté, mods par site, et un code `ZRK1:` pour
-  partager ton setup.
-- **Extensions Chrome** depuis le Chrome Web Store.
-- **En français et en anglais**, au choix.
+## ✨ Et aussi
+
+- **Bouton Retour** qui suit vraiment ton historique, même d'un site à l'autre.
+- **Écran partagé** : deux onglets côte à côte. **Mode zen** (`Ctrl+Maj+F`) : plus aucune barre.
+- **Capture d'écran** (`Ctrl+Maj+S`) d'une zone, à copier ou enregistrer.
+- **Gestes de la souris** : clic droit maintenu ← précédent, → suivant, ↓ nouvel onglet.
+- **Import en un clic** depuis Chrome, Edge, Opera GX, Brave, Vivaldi et Firefox : favoris et
+  tous les onglets ouverts.
+- **Gestionnaire de mots de passe chiffré**.
+- **Assistant IA** (`Ctrl+Maj+A`) qui lit la page : 100 % local avec Ollama, ou avec ta clé Groq,
+  OpenAI ou Anthropic.
+- **Onglets en veille** : les onglets inutilisés libèrent leur mémoire tout seuls.
+- **Animations partout** : onglets, boutons, notifications, ciel animé, sons cosmiques (désactivables).
 
 ---
 
-## Installer Ȥrk sur Windows
+## 💾 Installer Ȥrk
+
+### 🪟 Windows
 
 <img src="images/installateur.jpg" alt="L'installeur cosmique de Ȥrk" width="100%" />
 
-1. **Télécharge** [`Zrk-Setup-0.1.0.exe`](download/Zrk-Setup-0.1.0.exe?raw=true) (6,5 Mo).
-2. **Double-clique** sur le fichier téléchargé.
+1. **Télécharge** [`Zrk-Setup-windows-x64.exe`](download/Zrk-Setup-windows-x64.exe?raw=true) (7 Mo).
+2. **Double-clique** dessus, puis **« Installer Ȥrk »**. Pas besoin des droits administrateur.
 3. Si Windows affiche **« Windows a protégé votre ordinateur »** : clique sur
-   **« Informations complémentaires »** puis **« Exécuter quand même »**.
-   (L'installeur n'a pas encore de certificat de signature payant ; c'est normal pour un
-   nouveau logiciel.)
-4. Clique sur **« Installer Ȥrk »**. Pas besoin des droits administrateur : Ȥrk s'installe pour
-   toi seul, en quelques secondes, puis s'ouvre.
-5. Au premier lancement, Ȥrk te propose de devenir ton navigateur par défaut et d'importer tes
-   favoris et onglets depuis ton ancien navigateur.
+   **« Informations complémentaires »** puis **« Exécuter quand même »**. Ce message apparaît pour
+   tout nouveau logiciel qui n'a pas encore de certificat de signature payant.
 
-**Configuration** : Windows 10 ou 11, 64 bits. Ȥrk utilise Microsoft Edge WebView2, déjà présent
-sur Windows 11 et sur les Windows 10 à jour ; s'il manque, l'installeur le télécharge tout seul.
+Windows 10 ou 11, 64 bits. Ȥrk utilise Microsoft Edge WebView2, déjà présent sur Windows 11 et les
+Windows 10 à jour ; s'il manque, l'installeur le télécharge.
 
-**Ȥrk Drop** : la première fois, Windows demande d'autoriser Ȥrk sur le réseau. Accepte pour les
-réseaux privés, sinon les autres appareils ne te verront pas.
+### 🐧 Linux
 
-**Désinstaller** : Paramètres Windows → Applications → Ȥrk → Désinstaller.
+| Format | Fichier | Installer |
+|---|---|---|
+| **AppImage** (toutes les distributions, se met à jour toute seule) | [`Zrk-linux-x86_64.AppImage`](download/Zrk-linux-x86_64.AppImage?raw=true) (80 Mo) | `chmod +x Zrk-linux-x86_64.AppImage` puis double-clic |
+| **.deb** (Ubuntu, Debian, Mint…) | [`Zrk-linux-amd64.deb`](download/Zrk-linux-amd64.deb?raw=true) (5 Mo) | `sudo apt install ./Zrk-linux-amd64.deb` |
+| **.rpm** (Fedora, openSUSE…) | [`Zrk-linux-x86_64.rpm`](download/Zrk-linux-x86_64.rpm?raw=true) (5 Mo) | `sudo dnf install ./Zrk-linux-x86_64.rpm` |
+
+### 🍎 macOS
+
+Bientôt : la version pour Mac (Intel et Apple Silicon) arrive.
+
+### 🔄 Mises à jour automatiques
+
+Ȥrk vérifie tout seul s'il existe une nouvelle version, la télécharge en silence et l'installe :
+tu as toujours la dernière version, sans rien faire. Chaque mise à jour est signée : Ȥrk refuse
+tout fichier qui ne vient pas de Ȥrk Team. (Avec le `.deb` ou le `.rpm`, Ȥrk te prévient et tu
+mets à jour avec ton gestionnaire de paquets.)
 
 ---
 
-## Raccourcis clavier
+## ⌨️ Raccourcis clavier
 
 | Action | Raccourci |
 |---|---|
@@ -125,17 +186,8 @@ réseaux privés, sinon les autres appareils ne te verront pas.
 | Mode zen | `Ctrl+Maj+F` |
 | Capture d'écran | `Ctrl+Maj+S` |
 | Assistant IA | `Ctrl+Maj+A` |
-| Onglets verticaux | `Ctrl+Maj+B` |
+| Quitter le mode cinéma | `Échap` |
 | Paramètres | `Ctrl+,` |
-
----
-
-## Bon à savoir
-
-- **Vitesse des pages** : elles sont affichées par le même moteur qu'Edge. Ȥrk ne les affiche pas
-  plus vite qu'Edge ; il gagne sur la légèreté, la mise en veille des onglets et le blocage des pubs.
-- **Ȥrk Drop** fonctionne entre ordinateurs qui ont Ȥrk, sur le même réseau.
-- **Pour l'instant sur Windows** ; macOS et Linux arrivent.
 
 ---
 
@@ -150,19 +202,22 @@ réseaux privés, sinon les autres appareils ne te verront pas.
 
 ### Ȥrk, the cosmic, ultra-light browser
 
-A Windows 10/11 browser written in Rust. It renders pages with WebView2, the Chromium engine of
-Microsoft Edge, so every site that works in Chrome or Edge works in Ȥrk, from a 6.5 MB installer.
+A browser written in Rust for Windows and Linux (macOS soon), in 68 languages, with silent signed
+automatic updates. On Windows it renders pages with WebView2, the Chromium engine of Microsoft
+Edge, so every site that works in Chrome or Edge works in Ȥrk.
 
-**What's different**: a dynamic island (music from any tab, downloads, timer, camera and mic
-dots), Ȥrk Drop (encrypted sharing of files, text and links with the Ȥrk computers around you on
-the same network, with no account, no cloud and no QR code), a built-in ad and tracker blocker,
-an animated cosmic sky with sounds, quick actions in the address bar, a reading mode that reads
-aloud, split screen, zen mode, screenshots, mouse gestures, one-click import from Chrome, Edge,
-Opera GX, Brave, Vivaldi and Firefox, an encrypted password manager, and an AI assistant (free with
-no key, fully local with Ollama, or your own key).
+**What's different**: an immersive cinema mode when a video starts (a planet smashes the page, the
+room goes dark, cinema seats appear), messages from WhatsApp, Instagram, TikTok, Snapchat and more
+shown in Ȥrk with an AI summary, an interactive welcome film with a guided setup, a dynamic island,
+Ȥrk Drop (encrypted sharing with the Ȥrk computers around you, no account, no cloud), a built-in ad
+and tracker blocker, quick actions in the address bar (`>`), a reading mode that reads aloud, split
+screen, zen mode, screenshots, mouse gestures, one-click import from Chrome, Edge, Opera GX, Brave,
+Vivaldi and Firefox, an encrypted password manager and an AI assistant.
 
-**Install**: download [`Zrk-Setup-0.1.0.exe`](download/Zrk-Setup-0.1.0.exe?raw=true), run it
-(if SmartScreen appears: *More info* → *Run anyway*, the installer is not code-signed yet), then
-click *Install*. No admin rights needed.
+**Install**: Windows: download [`Zrk-Setup-windows-x64.exe`](download/Zrk-Setup-windows-x64.exe?raw=true)
+and run it (if SmartScreen appears: *More info* → *Run anyway*). Linux: the
+[AppImage](download/Zrk-linux-x86_64.AppImage?raw=true), [.deb](download/Zrk-linux-amd64.deb?raw=true)
+or [.rpm](download/Zrk-linux-x86_64.rpm?raw=true). Coming soon to the App Store, Google Play, the Meta
+Quest Store and the Microsoft Store.
 
 </details>

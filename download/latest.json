@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "notes": "Mode immersif cinéma (avec la planète qui explose), notifications de tes réseaux résumées par l'IA, accueil interactif avec configuration, 68 langues, bouton Retour réparé, import des navigateurs réparé.",
+  "pub_date": "2026-12-17T21:49:23Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURldyN1htR2hqTGhzSjdwUlplQjhsbXJXVGp0STBCQ0ZFNFRxU2NvVWlVZTRvWENWNDVlTWlTYUlrRUs3bFZEYnNQcDhjczBUMStaT0Voam1wTnlPM1VQNGZoRU5keFFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQzNDcyCWZpbGU6WnJrXzAuMi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMApsZUdXRzh3ZHBMOUdwU0pDL3A2MVhyT2lJNm9vaU5udHEvaXNhMjZDNWxaMFVGMENmZVU0NkJJMG12dWV4UHhwRFZuV3F1blN0Mjd1WE1NckMvS1hDZz09Cg==",
+      "url": "https://github.com/rkfteamdiscord-afk/zrk-browser/releases/download/zrk-v0.2.0/Zrk-windows-x64-update.exe"
+    },
+    "linux-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURldyN1htR2hqTHJnSmFxbHBUUEozTDV6cjVodThyaDluS0dpV2N4R2RVSmFVMTg0OEc0VzFGWGp4MmRVRm9jRWdMZlU3RUdQRkxvVzVHcVZyZU5xd051Z21PM0hEUXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQzNzY5CWZpbGU6WnJrXzAuMi4wX2FtZDY0LkFwcEltYWdlCXZlcnNpb246MC4yLjAKRjNWMHMwcnZMcHFObWZOL0FFWVRxQ3o3TStTd3lVaUxZRkwyU2hSUit4WW1rVXhaOFNteG4vMDFnV0FtN1lPTGhuL0loWlN6YW55T01yQjQ5Z0crQUE9PQo=",
+      "url": "https://github.com/rkfteamdiscord-afk/zrk-browser/releases/download/zrk-v0.2.0/Zrk-linux-x86_64.AppImage"
+    }
+  }
+}
