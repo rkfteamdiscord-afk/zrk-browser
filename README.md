@@ -4,7 +4,7 @@
 
 ### [⬇️ Windows](download/Zrk-Setup-windows-x64.exe?raw=true) · [🐧 Linux](#-linux) · 🍎 macOS : bientôt
 
-<sub>Version 0.2.2 · gratuit · sans compte · mises à jour automatiques · par <a href="https://varhex.com">Ȥrk Team</a></sub>
+<sub>Version 0.2.3 · gratuit · sans compte · mises à jour automatiques · par <a href="https://varhex.com">Ȥrk Team</a></sub>
 
 <br />
 
