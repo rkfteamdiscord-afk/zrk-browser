@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="images/banner.svg" alt="Ȥrk, le navigateur cosmique" width="100%" />
+<img src="images/banner.jpg" alt="Ȥrk, le navigateur qui flotte" width="100%" />
 
 ### [⬇️ Windows](download/Zrk-Setup-windows-x64.exe?raw=true) · [🐧 Linux](#-linux) · 🍎 macOS : bientôt
 
-<sub>Version 0.2.3 · gratuit · sans compte · mises à jour automatiques · par <a href="https://varhex.com">Ȥrk Team</a></sub>
+<sub>Version 0.3.0 · gratuit · sans compte · mises à jour automatiques · par <a href="https://varhex.com">Ȥrk Team</a></sub>
 
 <br />
 
@@ -15,7 +15,7 @@
 
 <br /><br />
 
-<img src="images/accueil.jpg" alt="La page d'accueil de Ȥrk avec ses outils fléchés : onglets, Retour, barre d'adresse, île dynamique, assistant IA, Ȥrk Drop, réglages, menu et widgets" width="100%" />
+<img src="images/accueil.jpg" alt="La page d'accueil de Ȥrk en Liquid Glass avec ses outils fléchés : onglets, Retour, barre d'adresse, île dynamique, assistant IA, Ȥrk Drop, réglages, menu, horloge, recherche Web ou IA, raccourcis et widgets" width="100%" />
 
 <sub>Captures de l'interface de Ȥrk, avec des données d'exemple</sub>
 
@@ -27,6 +27,7 @@
 
 | | **Ȥrk** | Chrome | Edge | Opera GX | Brave |
 |---|:---:|:---:|:---:|:---:|:---:|
+| **Design Liquid Glass animé** : capsules de couleur qui défilent, boutons qui flottent, horloge en verre | ✅ | ❌ | ❌ | thèmes | ❌ |
 | **Mode immersif cinéma** quand une vidéo démarre (avec une planète qui explose) | ✅ | ❌ | ❌ | ❌ | ❌ |
 | **Messages de tes réseaux** (WhatsApp, Instagram, TikTok, Snap…) **résumés par l'IA** | ✅ | ❌ | ❌ | messageries dans la barre | ❌ |
 | **Île dynamique** (musique, téléchargements, minuteur, caméra/micro) | ✅ | ❌ | ❌ | ❌ | ❌ |
@@ -72,21 +73,23 @@ qu'elle t'a envoyé et sur quel réseau**, plus un **résumé par l'IA** quand l
 
 <img src="images/notifications.jpg" alt="Une notification WhatsApp de Paul avec le bouton Ouvrir, et la proposition de passer en mode immersif" width="100%" />
 
-## 🪐 Premier lancement : un film interactif, puis ta configuration
+## 🪐 Premier lancement : une intro de 20 secondes, puis ta configuration
 
-À la première ouverture, un petit film présente Ȥrk (il avance tout seul, ou avec les flèches),
-puis tu configures tout en quelques clics : **la langue (68 langues)**, les couleurs et le thème,
-tes réseaux, les fonctions, l'import depuis ton ancien navigateur. La petite planète IA de Ȥrk te
-guide… jusqu'à ce qu'une autre planète lui mette une gifle pour qu'elle arrête de t'embêter. 😄
+À chaque ouverture, un écran de chargement de 3 secondes ; à la toute première, une intro de 20
+secondes : les capsules de couleur montent, le logo se dessine, puis les fonctions de Ȥrk
+s'envolent. Ensuite tu configures tout en quelques clics : **la langue (68 langues)**, les
+couleurs et le thème, tes réseaux, les fonctions, l'import depuis ton ancien navigateur, avec la
+petite planète IA de Ȥrk pour te guider. L'intro se revoit et le chargement se coupe dans
+Réglages → Apparence.
 
 <table>
 <tr>
-<td width="50%"><img src="images/film.jpg" alt="Le film d'accueil avec la petite planète Ȥrk qui fait la visite" width="100%" /></td>
-<td width="50%"><img src="images/langues.jpg" alt="Le choix parmi 68 langues" width="100%" /></td>
+<td width="50%"><img src="images/chargement.jpg" alt="L'écran de chargement : le logo Ȥrk se dessine au milieu des capsules de couleur" width="100%" /></td>
+<td width="50%"><img src="images/intro.jpg" alt="L'intro : le logo Ȥrk et quatre fonctions phares, IA intégrée, Ȥrk Drop, mode cinéma et bloqueur de pubs" width="100%" /></td>
 </tr>
 <tr>
+<td width="50%"><img src="images/langues.jpg" alt="Le choix parmi 68 langues" width="100%" /></td>
 <td width="50%"><img src="images/reseaux.jpg" alt="Le choix des réseaux à connecter" width="100%" /></td>
-<td width="50%"><img src="images/gifle.jpg" alt="Une planète en colère gifle la petite planète Ȥrk : PAF !" width="100%" /></td>
 </tr>
 </table>
 
@@ -94,7 +97,7 @@ guide… jusqu'à ce qu'une autre planète lui mette une gifle pour qu'elle arr�
 
 ## ⚙️ Tout se règle
 
-Thème (10 thèmes : Verre liquide, Cosmos, Néon, Matrix…), couleurs, fond d'écran image ou vidéo,
+Thème (11 thèmes : Liquid Glass, Verre liquide, Cosmos, Néon, Matrix…), couleurs, fond d'écran image ou vidéo,
 île dynamique, onglets en haut ou sur le côté, IA, réseaux, sons, mode immersif, vie privée,
 mots de passe, mods par site, extensions Chrome… et un code `ZRK1:` pour partager ton setup.
 
@@ -107,13 +110,21 @@ fenêtre privée, historique, mots de passe…
 
 <img src="images/actions.jpg" alt="La liste des actions de Ȥrk dans la barre d'adresse" width="100%" />
 
+## 💬 Ȥrk Social : amis, discussions, appels et serveurs
+
+La deuxième face de Ȥrk, à un clic de la recherche. Un pseudo et un code (facultatif) suffisent pour
+retrouver ton compte sur tous tes appareils. Ajoute des amis, discute en chiffré de bout en bout
+(photos et petits fichiers compris), appelle en vocal ou en vidéo, rejoins des serveurs avec leurs
+salons et leurs liens d'invitation. Ton profil se personnalise entièrement : bannière, avatar,
+police, statut, appli en cours, liens, CSS et plus de 10 000 décorations animées.
+
 ## 📡 Ȥrk Drop : partage instantané, chiffré, sans compte
 
 Envoie des fichiers, du texte ou un lien à un autre ordinateur qui a Ȥrk, sur le même réseau. Les
 appareils autour apparaissent comme des planètes sur un radar ; l'autre accepte, et c'est envoyé.
 Chiffré de bout en bout (Noise, ChaCha20-Poly1305), avec un code à 6 chiffres pour vérifier.
 
-<img src="images/zrk-drop.jpg" alt="Ȥrk Drop : le radar cosmique des appareils autour de soi" width="100%" />
+<img src="images/zrk-drop.jpg" alt="Ȥrk Drop : le radar des appareils autour de soi" width="100%" />
 
 ## 📖 Mode lecture avec voix
 
@@ -134,7 +145,7 @@ lit à voix haute.
 - **Assistant IA** (`Ctrl+Maj+A`) qui lit la page : 100 % local avec Ollama, ou avec ta clé Groq,
   OpenAI ou Anthropic.
 - **Onglets en veille** : les onglets inutilisés libèrent leur mémoire tout seuls.
-- **Animations partout** : onglets, boutons, notifications, ciel animé, sons cosmiques (désactivables).
+- **Animations partout** : onglets, boutons, notifications, fond qui défile, sons cosmiques (désactivables).
 
 ---
 
@@ -142,10 +153,8 @@ lit à voix haute.
 
 ### 🪟 Windows
 
-<img src="images/installateur.jpg" alt="L'installeur cosmique de Ȥrk" width="100%" />
-
-1. **Télécharge** [`Zrk-Setup-windows-x64.exe`](download/Zrk-Setup-windows-x64.exe?raw=true) (7 Mo).
-2. **Double-clique** dessus, puis **« Installer Ȥrk »**. Pas besoin des droits administrateur.
+1. **Télécharge** [`Zrk-Setup-windows-x64.exe`](download/Zrk-Setup-windows-x64.exe?raw=true) (5 Mo).
+2. **Double-clique** dessus, puis **« Installer »**. Pas besoin des droits administrateur.
 3. Si Windows affiche **« Windows a protégé votre ordinateur »** : clique sur
    **« Informations complémentaires »** puis **« Exécuter quand même »**. Ce message apparaît pour
    tout nouveau logiciel qui n'a pas encore de certificat de signature payant.
@@ -200,7 +209,7 @@ mets à jour avec ton gestionnaire de paquets.)
 <details>
 <summary><b>English</b></summary>
 
-### Ȥrk, the cosmic, ultra-light browser
+### Ȥrk, the floating, ultra-light browser
 
 A browser written in Rust for Windows and Linux (macOS soon), in 68 languages, with silent signed
 automatic updates. On Windows it renders pages with WebView2, the Chromium engine of Microsoft
@@ -208,7 +217,8 @@ Edge, so every site that works in Chrome or Edge works in Ȥrk.
 
 **What's different**: an immersive cinema mode when a video starts (a planet smashes the page, the
 room goes dark, cinema seats appear), messages from WhatsApp, Instagram, TikTok, Snapchat and more
-shown in Ȥrk with an AI summary, an interactive welcome film with a guided setup, a dynamic island,
+shown in Ȥrk with an AI summary, an animated Liquid Glass design (scrolling colour capsules, floating
+buttons, a glass clock), a 20-second intro and a guided setup, a dynamic island,
 Ȥrk Drop (encrypted sharing with the Ȥrk computers around you, no account, no cloud), a built-in ad
 and tracker blocker, quick actions in the address bar (`>`), a reading mode that reads aloud, split
 screen, zen mode, screenshots, mouse gestures, one-click import from Chrome, Edge, Opera GX, Brave,
