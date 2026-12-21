@@ -1,10 +1,11 @@
 <div align="center">
 
-<img src="images/banner.jpg" alt="Ȥrk, le navigateur qui flotte" width="100%" />
+<img src="images/banner.jpg" alt="Ȥrk, le navigateur ultra rapide et ultra léger, écrit en Rust, en Liquid Glass" width="100%" />
 
-### [⬇️ Windows](download/Zrk-Setup-windows-x64.exe?raw=true) · [🐧 Linux](#-linux) · 🍎 macOS : bientôt
+### [⬇️ Windows](download/Zrk-Setup-windows-x64.exe?raw=true) · [🐧 Linux](#-linux) · 🍎 Mac : bientôt
 
 <sub>Version 0.4.0 · gratuit · sans compte · mises à jour automatiques · par <a href="https://varhex.com">Ȥrk Team</a></sub>
+<br /><sub>Les applis flottantes, les clés d'IA chiffrées et le nouveau Social arrivent avec la mise à jour 0.5, en préparation.</sub>
 
 <br />
 
@@ -20,6 +21,18 @@
 <sub>Captures de l'interface de Ȥrk, avec des données d'exemple</sub>
 
 </div>
+
+---
+
+## 🫧 Le nouveau look : Liquid Glass
+
+Des capsules de couleur qui montent et descendent derrière tout, des boutons en verre qui flottent,
+des applis qui dérivent sur les côtés de ta page d'accueil, une horloge en verre. Et **11 thèmes**,
+**5 styles de fond** (capsules, cosmos, image, vidéo, couleur), ton propre CSS et des mods par site.
+
+<img src="images/look.jpg" alt="La page d'accueil de Ȥrk en Liquid Glass : capsules de couleur, horloge en verre, recherche et raccourcis" width="100%" />
+
+<img src="images/themes.jpg" alt="Les 11 thèmes de Ȥrk côte à côte" width="100%" />
 
 ---
 
@@ -62,7 +75,9 @@ vidéo, avec des fauteuils de cinéma devant toi. Même explosion quand tu passe
 </tr>
 </table>
 
-## 🔔 Tes réseaux dans Ȥrk, résumés par l'IA
+<img src="images/immersif.jpg" alt="Un jeu en mode immersif : la note « Mode cinéma, notifications en pause » et une notification Snapchat décrite par l'IA" width="100%" />
+
+## 🔔 Tes réseaux dans Ȥrk, décrits par l'IA
 
 Connecte **WhatsApp, Instagram, TikTok, Snapchat, Messenger, Discord, Telegram, X et Gmail** : ils
 restent ouverts en onglets épinglés, et chaque message s'affiche dans Ȥrk avec **la personne, ce
@@ -95,6 +110,27 @@ Réglages → Apparence.
 
 <sub>Les langues autres que le français et l'anglais sont traduites automatiquement ; quelques textes restent en anglais.</sub>
 
+## 🎵 Ta musique dans l'île dynamique
+
+Une musique ou une vidéo joue dans un onglet ? Elle s'affiche dans l'île en haut de la fenêtre,
+avec la pochette et un égaliseur. Survole-la : lecture, pause, morceau suivant, volume, aller à
+l'onglet. Style noir, verre ou néon, trois tailles, au centre ou à droite. Elle montre aussi tes
+téléchargements, un minuteur et quand un site utilise ta caméra ou ton micro.
+
+<img src="images/ile.jpg" alt="L'île dynamique ouverte sur une musique, en style noir, verre et néon" width="100%" />
+
+## 🎮 Mode jeu et Ȥrk Control
+
+Tu lances un jeu : Ȥrk se fait tout petit. Il limite sa mémoire et son processeur, endort les onglets
+inutiles, active l'anti-chute d'images et te montre en direct ce qu'il prend à ton PC.
+
+<img src="images/jeu.jpg" alt="Le mode jeu de Ȥrk et le panneau Ȥrk Control" width="100%" />
+
+## 🎙️ « Hey Ȥrk »
+
+Dis « Hey Ȥrk » et pose ta question à voix haute : l'IA de Ȥrk t'écoute et te répond. Bientôt sur
+iPhone, même téléphone verrouillé.
+
 ## ⚙️ Tout se règle
 
 Thème (11 thèmes : Liquid Glass, Verre liquide, Cosmos, Néon, Matrix…), couleurs, fond d'écran image ou vidéo,
@@ -117,6 +153,10 @@ retrouver ton compte sur tous tes appareils. Ajoute des amis, discute en chiffr�
 (photos et petits fichiers compris), appelle en vocal ou en vidéo, rejoins des serveurs avec leurs
 salons et leurs liens d'invitation. Ton profil se personnalise entièrement : bannière, avatar,
 police, statut, appli en cours, liens, CSS et plus de 10 000 décorations animées.
+Crée ton serveur en trois clics à partir d'un modèle : salons, vocaux, rôles et permissions,
+emojis, règles, protection anti-raid.
+
+<img src="images/social.jpg" alt="Un serveur Ȥrk Gaming tout juste créé et une discussion privée chiffrée" width="100%" />
 
 ## 📡 Ȥrk Drop : partage instantané, chiffré, sans compte
 
@@ -146,6 +186,15 @@ lit à voix haute.
   OpenAI ou Anthropic.
 - **Onglets en veille** : les onglets inutilisés libèrent leur mémoire tout seuls.
 - **Animations partout** : onglets, boutons, notifications, fond qui défile, sons cosmiques (désactivables).
+
+## 🔒 Sécurité
+
+- **Tes mots de passe et tes clés d'IA sont chiffrés** sur ton ordinateur (ChaCha20-Poly1305 ; sur
+  Windows, la clé elle-même est protégée par ton compte Windows).
+- **Chaque mise à jour est signée** : Ȥrk refuse tout fichier qui ne vient pas de Ȥrk Team.
+- **Les pages web restent enfermées** : un site ne peut ni lire l'interface de Ȥrk ni changer
+  l'adresse affichée.
+- **Sans compte** pour naviguer ; les discussions Social sont chiffrées de bout en bout.
 
 ---
 
