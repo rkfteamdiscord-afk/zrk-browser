@@ -2,10 +2,10 @@
 
 <img src="images/banner.jpg" alt="Ȥrk, le navigateur ultra rapide et ultra léger, écrit en Rust, en Liquid Glass" width="100%" />
 
-### [⬇️ Windows](download/Zrk-Setup-windows-x64.exe?raw=true) · [🐧 Linux](#-linux) · 🍎 Mac : bientôt
+### [⬇️ Windows](download/Zrk-Setup-windows-x64.exe?raw=true) · [🐧 Linux](#-linux) · [🍎 Mac](download/Zrk-macOS-universal.dmg?raw=true)
 
 <sub>Version 0.4.0 · gratuit · sans compte · mises à jour automatiques · par <a href="https://varhex.com">Ȥrk Team</a></sub>
-<br /><sub>Les applis flottantes, les clés d'IA chiffrées et le nouveau Social arrivent avec la mise à jour 0.5, en préparation.</sub>
+<br /><sub>Sur Mac, c'est déjà la 0.5 : applis flottantes, clés d'IA chiffrées, nouveau Social. Windows et Linux la reçoivent bientôt par mise à jour automatique.</sub>
 
 <br />
 
@@ -219,9 +219,16 @@ Windows 10 à jour ; s'il manque, l'installeur le télécharge.
 | **.deb** (Ubuntu, Debian, Mint…) | [`Zrk-linux-amd64.deb`](download/Zrk-linux-amd64.deb?raw=true) (5 Mo) | `sudo apt install ./Zrk-linux-amd64.deb` |
 | **.rpm** (Fedora, openSUSE…) | [`Zrk-linux-x86_64.rpm`](download/Zrk-linux-x86_64.rpm?raw=true) (5 Mo) | `sudo dnf install ./Zrk-linux-x86_64.rpm` |
 
-### 🍎 macOS
+### 🍎 Mac
 
-Bientôt : la version pour Mac (Intel et Apple Silicon) arrive.
+1. **Télécharge** [`Zrk-macOS-universal.dmg`](download/Zrk-macOS-universal.dmg?raw=true) (Mac Intel et Apple Silicon).
+2. **Ouvre-le** et glisse **Ȥrk** dans **Applications**.
+3. Au premier lancement, macOS peut dire qu'il ne peut pas vérifier l'app (elle n'a pas encore de
+   certificat Apple payant) : ouvre **Réglages Système → Confidentialité et sécurité**, puis
+   **« Ouvrir quand même »** en face de Ȥrk.
+
+macOS 11 ou plus récent. Pour l'instant, la version Mac ne se met pas à jour toute seule : reviens ici
+pour prendre la nouvelle.
 
 ### 🔄 Mises à jour automatiques
 
@@ -260,7 +267,7 @@ mets à jour avec ton gestionnaire de paquets.)
 
 ### Ȥrk, the floating, ultra-light browser
 
-A browser written in Rust for Windows and Linux (macOS soon), in 68 languages, with silent signed
+A browser written in Rust for Windows, Linux and Mac, in 68 languages, with silent signed
 automatic updates. On Windows it renders pages with WebView2, the Chromium engine of Microsoft
 Edge, so every site that works in Chrome or Edge works in Ȥrk.
 
@@ -276,7 +283,7 @@ Vivaldi and Firefox, an encrypted password manager and an AI assistant.
 **Install**: Windows: download [`Zrk-Setup-windows-x64.exe`](download/Zrk-Setup-windows-x64.exe?raw=true)
 and run it (if SmartScreen appears: *More info* → *Run anyway*). Linux: the
 [AppImage](download/Zrk-linux-x86_64.AppImage?raw=true), [.deb](download/Zrk-linux-amd64.deb?raw=true)
-or [.rpm](download/Zrk-linux-x86_64.rpm?raw=true). Coming soon to the App Store, Google Play, the Meta
+or [.rpm](download/Zrk-linux-x86_64.rpm?raw=true). Mac: the [disk image](download/Zrk-macOS-universal.dmg?raw=true). Coming soon to the App Store, Google Play, the Meta
 Quest Store and the Microsoft Store.
 
 </details>
