@@ -4,8 +4,8 @@
 
 ### [⬇️ Windows](download/Zrk-Setup-windows-x64.exe?raw=true) · [🐧 Linux](#-linux) · [🍎 Mac](download/Zrk-macOS-universal.dmg?raw=true)
 
-<sub>Version 0.4.0 · gratuit · sans compte · mises à jour automatiques · par <a href="https://varhex.com">Ȥrk Team</a></sub>
-<br /><sub>Sur Mac, c'est déjà la 0.5 : applis flottantes, clés d'IA chiffrées, nouveau Social. Windows et Linux la reçoivent bientôt par mise à jour automatique.</sub>
+<sub>Version 0.5.0 · gratuit · sans compte · mises à jour automatiques · par <a href="https://varhex.com">Ȥrk Team</a></sub>
+<br /><sub>Nouveau dans la 0.5 : Ȥrk Live. Ȥrk se met à jour tout seul sur Windows, Mac et Linux, et son interface reçoit les nouveautés sans rien réinstaller.</sub>
 
 <br />
 
@@ -227,13 +227,13 @@ Windows 10 à jour ; s'il manque, l'installeur le télécharge.
    certificat Apple payant) : ouvre **Réglages Système → Confidentialité et sécurité**, puis
    **« Ouvrir quand même »** en face de Ȥrk.
 
-macOS 11 ou plus récent. Pour l'instant, la version Mac ne se met pas à jour toute seule : reviens ici
-pour prendre la nouvelle.
+macOS 11 ou plus récent. Ensuite, Ȥrk se met à jour tout seul, comme sur Windows et Linux.
 
 ### 🔄 Mises à jour automatiques
 
 Ȥrk vérifie tout seul s'il existe une nouvelle version, la télécharge en silence et l'installe :
-tu as toujours la dernière version, sans rien faire. Chaque mise à jour est signée : Ȥrk refuse
+tu as toujours la dernière version, sans rien faire. Les nouveautés de l'interface arrivent même
+sans réinstaller (Ȥrk Live), au prochain démarrage. Chaque mise à jour est signée : Ȥrk refuse
 tout fichier qui ne vient pas de Ȥrk Team. (Avec le `.deb` ou le `.rpm`, Ȥrk te prévient et tu
 mets à jour avec ton gestionnaire de paquets.)
 
