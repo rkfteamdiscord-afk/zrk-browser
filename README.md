@@ -1,200 +1,217 @@
 <div align="center">
 
-<img src="images/banner.jpg" alt="Ȥrk, le navigateur ultra rapide et ultra léger, écrit en Rust, en Liquid Glass" width="100%" />
+<img src="images/banner.jpg" alt="Ȥrk sur un ordinateur et sur un iPhone, entouré de ses capsules de couleur en 3D" width="100%" />
+
+# Ȥrk
+
+**Le navigateur ultra léger, écrit en Rust, que tu changes entièrement.**
 
 ### [⬇️ Windows](download/Zrk-Setup-windows-x64.exe?raw=true) · [🐧 Linux](#-linux) · [🍎 Mac](download/Zrk-macOS-universal.dmg?raw=true)
 
-<sub>Version 0.5.0 · gratuit · sans compte · mises à jour automatiques · par <a href="https://varhex.com">Ȥrk Team</a></sub>
-<br /><sub>Nouveau dans la 0.5 : Ȥrk Live. Ȥrk se met à jour tout seul sur Windows, Mac et Linux, et son interface reçoit les nouveautés sans rien réinstaller.</sub>
+<sub>Gratuit · sans compte · se met à jour tout seul · par <a href="https://varhex.com">Ȥrk Team</a></sub>
 
 <br />
 
-![App Store : bientôt](https://img.shields.io/badge/App_Store-bientôt-7b5cff?style=for-the-badge&logo=apple&logoColor=white)
-![Google Play : bientôt](https://img.shields.io/badge/Google_Play-bientôt-ff4fa0?style=for-the-badge&logo=googleplay&logoColor=white)
-![Meta Quest Store : bientôt](https://img.shields.io/badge/Meta_Quest_Store-bientôt-2fb6ff?style=for-the-badge&logo=meta&logoColor=white)
+![iPhone : bientôt](https://img.shields.io/badge/iPhone-bientôt-7b5cff?style=for-the-badge&logo=apple&logoColor=white)
+![Android : bientôt](https://img.shields.io/badge/Android-bientôt-ff4fa0?style=for-the-badge&logo=android&logoColor=white)
 ![Microsoft Store : bientôt](https://img.shields.io/badge/Microsoft_Store-bientôt-9a6bff?style=for-the-badge)
-
-<br /><br />
-
-<img src="images/accueil.jpg" alt="La page d'accueil de Ȥrk en Liquid Glass avec ses outils fléchés : onglets, Retour, barre d'adresse, île dynamique, assistant IA, Ȥrk Drop, réglages, menu, horloge, recherche Web ou IA, raccourcis et widgets" width="100%" />
-
-<sub>Captures de l'interface de Ȥrk, avec des données d'exemple</sub>
 
 </div>
 
----
+## Nouveau dans Ȥrk 0.7
 
-## 🫧 Le nouveau look : Liquid Glass
-
-Des capsules de couleur qui montent et descendent derrière tout, des boutons en verre qui flottent,
-des applis qui dérivent sur les côtés de ta page d'accueil, une horloge en verre. Et **11 thèmes**,
-**5 styles de fond** (capsules, cosmos, image, vidéo, couleur), ton propre CSS et des mods par site.
-
-<img src="images/look.jpg" alt="La page d'accueil de Ȥrk en Liquid Glass : capsules de couleur, horloge en verre, recherche et raccourcis" width="100%" />
-
-<img src="images/themes.jpg" alt="Les 11 thèmes de Ȥrk côte à côte" width="100%" />
-
----
-
-## 🌌 Ce qui change par rapport aux autres navigateurs
-
-| | **Ȥrk** | Chrome | Edge | Opera GX | Brave |
-|---|:---:|:---:|:---:|:---:|:---:|
-| **Design Liquid Glass animé** : capsules de couleur qui défilent, boutons qui flottent, horloge en verre | ✅ | ❌ | ❌ | thèmes | ❌ |
-| **Mode immersif cinéma** quand une vidéo démarre (avec une planète qui explose) | ✅ | ❌ | ❌ | ❌ | ❌ |
-| **Messages de tes réseaux** (WhatsApp, Instagram, TikTok, Snap…) **résumés par l'IA** | ✅ | ❌ | ❌ | messageries dans la barre | ❌ |
-| **Île dynamique** (musique, téléchargements, minuteur, caméra/micro) | ✅ | ❌ | ❌ | ❌ | ❌ |
-| **Partage entre appareils sans compte ni cloud** | ✅ Ȥrk Drop | compte Google | compte Microsoft | via Opera | ❌ |
-| Installeur léger : utilise le moteur déjà présent dans Windows | ✅ 7 Mo | ❌ | intégré à Windows | ❌ | ❌ |
-| Bloqueur de pubs et de traqueurs intégré | ✅ | ❌ | ❌ | ✅ | ✅ |
-| Fond animé (planètes, étoiles filantes) et sons | ✅ | ❌ | ❌ | ✅ | ❌ |
-
-<sub>Comparaison des versions standard, sans extensions, à notre connaissance en décembre 2026.</sub>
-
-**Compatible avec tous tes sites** : sur Windows, Ȥrk affiche les pages avec WebView2, le moteur
-Chromium de Microsoft Edge. YouTube, Netflix, Discord, Twitch, Google Docs, les jeux web… tout ce
-qui marche dans Chrome ou Edge marche dans Ȥrk, sans embarquer une deuxième copie de Chromium.
+- **Mise à jour sans fermer Ȥrk.** La nouvelle version se met en place en une seconde, tes pages restent ouvertes.
+- **Décors vivants** : une chambre sous l'orage, un chalet sous la neige, une cabane en forêt, avec leurs vrais sons.
+- **22 fonctions CSS expliquées** : tu touches, tu règles, le navigateur change. Pas besoin de savoir coder.
+- **Ta photo partout** : derrière le navigateur, sur ton profil, dans ton serveur.
+- **Répertoire de 485 IA**, rangées par ce qu'elles font.
+- **Serveurs** avec leur propre page, leurs bots en JavaScript ou en Python, et cinq serveurs officiels déjà ouverts.
+- **Mode jeu** : Xbox, PlayStation, Epic, Steam, Roblox… au même endroit, avec les invitations.
+- **Première configuration en 3D** : tu vois ton navigateur changer pendant que tu choisis.
 
 ---
 
-## 🎬 Mode immersif cinéma
+## Ta page d'accueil
 
-Une vidéo démarre ? Ȥrk te propose de passer en **mode immersif**. Tu dis oui : une énorme
-planète traverse l'écran et **explose ta page**, puis la salle s'éteint. Il ne reste que la
-vidéo, avec des fauteuils de cinéma devant toi. Même explosion quand tu passes une vidéo en plein
-écran. `Échap` pour rallumer.
+Une horloge en verre, ta recherche, tes sites, tes réseaux. Derrière, des capsules de couleur qui montent et
+descendent. **11 thèmes**, et tout se déplace, se cache ou change de couleur.
+
+<img src="images/accueil.jpg" alt="La page d'accueil de Ȥrk : horloge, recherche Web ou IA, sites, réseaux, décor vivant et fonctions CSS" width="100%" />
+
+<img src="images/themes.jpg" alt="Les thèmes de Ȥrk côte à côte" width="100%" />
+
+### Des décors qui vivent
+
+L'orage gronde derrière la fenêtre, le feu crépite, les lucioles passent. Les sons sont de vrais enregistrements
+et tu les mélanges comme tu veux : pluie, feu, mer, train, vinyle, musiques douces. Tu peux aussi mettre **ta photo ou
+ta vidéo** : Ȥrk l'assombrit juste ce qu'il faut pour que tout reste lisible.
 
 <table>
 <tr>
-<td width="50%"><img src="images/explosion.gif" alt="La planète arrive, percute la page et l'explose en morceaux" width="100%" /></td>
-<td width="50%"><img src="images/cinema.jpg" alt="Le mode cinéma : tout est sombre autour de la vidéo, avec des fauteuils rouges" width="100%" /></td>
-</tr>
-<tr>
-<td align="center"><sub>L'explosion (animée)</sub></td>
-<td align="center"><sub>La salle de cinéma autour de la vidéo</sub></td>
+<td width="50%"><img src="images/decor-orage.jpg" alt="Le décor Nuit d'orage : une chambre à Noël, le sapin, la console et la tempête derrière la fenêtre" width="100%" /></td>
+<td width="50%"><img src="images/decor-foret.jpg" alt="Le décor Cabane en forêt : un feu de camp et des guirlandes la nuit" width="100%" /></td>
 </tr>
 </table>
 
-<img src="images/immersif.jpg" alt="Un jeu en mode immersif : la note « Mode cinéma, notifications en pause » et une notification Snapchat décrite par l'IA" width="100%" />
+## Change tout, sans savoir coder
 
-## 🔔 Tes réseaux dans Ȥrk, décrits par l'IA
+Fond, couleurs, coins, relief, lueur, police, animations : chaque fonction CSS a son explication, son interrupteur et
+ses réglages. Tu vois le résultat tout de suite. Tu sais coder ? Pars de zéro et écris ton propre CSS, pour **le
+navigateur, tes serveurs et ton profil**.
 
-Connecte **WhatsApp, Instagram, TikTok, Snapchat, Messenger, Discord, Telegram, X et Gmail** : ils
-restent ouverts en onglets épinglés, et chaque message s'affiche dans Ȥrk avec **la personne, ce
-qu'elle t'a envoyé et sur quel réseau**, plus un **résumé par l'IA** quand l'assistant est activé.
-- Navigation normale : la notification apparaît **en haut à gauche**.
-- Plein écran : une **petite** notification **en haut à droite**, sans te sortir de ta vidéo.
-- Mode cinéma : une mini notification discrète.
+<img src="images/style.jpg" alt="La page Ton style : 22 fonctions CSS expliquées, avec un aperçu en direct" width="100%" />
 
-<img src="images/notifications.jpg" alt="Une notification WhatsApp de Paul avec le bouton Ouvrir, et la proposition de passer en mode immersif" width="100%" />
+## « Hey Ȥrk »
 
-## 🪐 Premier lancement : une intro de 20 secondes, puis ta configuration
+Dis « Hey Ȥrk » et pose ta question à voix haute. Tu peux aussi **claquer deux fois des mains**, ou **lever la main**
+devant ta caméra. L'écoute se fait **sur ton appareil** : rien n'est envoyé tant que tu n'as pas appelé Ȥrk.
 
-À chaque ouverture, un écran de chargement de 3 secondes ; à la toute première, une intro de 20
-secondes : les capsules de couleur montent, le logo se dessine, puis les fonctions de Ȥrk
-s'envolent. Ensuite tu configures tout en quelques clics : **la langue (68 langues)**, les
-couleurs et le thème, tes réseaux, les fonctions, l'import depuis ton ancien navigateur, avec la
-petite planète IA de Ȥrk pour te guider. L'intro se revoit et le chargement se coupe dans
-Réglages → Apparence.
+L'IA lit la page ouverte, la résume, te l'explique ou la traduit. Branche ta clé Gemini, Groq, OpenAI ou Anthropic
+pour des réponses plus rapides, ou garde tout sur ton ordinateur avec Ollama.
+
+### Toutes les IA au même endroit
+
+485 IA rangées par usage : discuter, chercher, images, vidéo, musique, code… Et des **skills** à allumer d'un bouton
+pour que ton IA écrive mieux.
+
+<img src="images/ia.jpg" alt="Le répertoire des IA : 485 IA rangées par ce qu'elles font, et les skills" width="100%" />
+
+## Ȥrk Social
+
+La deuxième face de Ȥrk. Un pseudo et un code suffisent, sans e-mail ni numéro. Les messages privés sont **chiffrés de
+bout en bout**, les appels vocaux et vidéo sont compris.
+
+<img src="images/decouvrir.jpg" alt="La page Découvrir : cinq serveurs officiels et les serveurs créés par les membres" width="100%" />
+
+**Ton serveur, entièrement à toi.** Un assistant te guide en quelques étapes. Ensuite, un atelier complet : rôles,
+salons, protection, statistiques, et une page d'accueil que tu dessines en HTML, CSS et JavaScript.
+Les **100 premiers serveurs** gardent le badge **Fondateur**, avec leur numéro.
 
 <table>
 <tr>
-<td width="50%"><img src="images/chargement.jpg" alt="L'écran de chargement : le logo Ȥrk se dessine au milieu des capsules de couleur" width="100%" /></td>
-<td width="50%"><img src="images/intro.jpg" alt="L'intro : le logo Ȥrk et quatre fonctions phares, IA intégrée, Ȥrk Drop, mode cinéma et bloqueur de pubs" width="100%" /></td>
+<td width="50%"><img src="images/atelier.jpg" alt="L'atelier d'un serveur : vue d'ensemble, statistiques et choses à faire" width="100%" /></td>
+<td width="50%"><img src="images/bots.jpg" alt="L'éditeur de bots : le code à gauche, l'essai à droite" width="100%" /></td>
 </tr>
 <tr>
-<td width="50%"><img src="images/langues.jpg" alt="Le choix parmi 68 langues" width="100%" /></td>
-<td width="50%"><img src="images/reseaux.jpg" alt="Le choix des réseaux à connecter" width="100%" /></td>
+<td align="center"><sub>L'atelier de ton serveur</sub></td>
+<td align="center"><sub>Tes bots, en JavaScript ou en Python, essayés avant de publier</sub></td>
+</tr>
+</table>
+
+**Il y a déjà du monde à qui parler.** Zibo, Nova, Pixel, Mika et Zed sont des **personnages écrits par Ȥrk**, et c'est
+marqué. Ils jouent avec toi au morpion, au puissance 4, au quiz, te proposent des styles ou de la musique.
+
+<table>
+<tr>
+<td width="50%"><img src="images/serveur.jpg" alt="L'Arcade, un serveur officiel, avec sa page en 3D et son défi du jour" width="100%" /></td>
+<td width="50%"><img src="images/personnages.jpg" alt="Une partie de morpion avec Nova, un personnage Ȥrk" width="100%" /></td>
+</tr>
+<tr>
+<td align="center"><sub>L'Arcade, un des serveurs officiels</sub></td>
+<td align="center"><sub>Un morpion avec Nova, personnage Ȥrk</sub></td>
+</tr>
+</table>
+
+## Mode jeu
+
+Tes plateformes, tes pseudos, tes potes et l'état des serveurs de jeu, sans quitter Ȥrk. Tu lances un jeu : Ȥrk se fait
+tout petit, endort les onglets inutiles et rend la mémoire à ta partie.
+
+<table>
+<tr>
+<td width="50%"><img src="images/jeux.jpg" alt="Le mode jeu : Xbox, PlayStation, Epic Games, Fortnite, Steam, Nintendo Switch, Roblox…" width="100%" /></td>
+<td width="50%"><img src="images/inviter.jpg" alt="Inviter des amis à jouer : le jeu, la plateforme, l'heure et les amis" width="100%" /></td>
+</tr>
+</table>
+
+## D'un appareil à l'autre
+
+- **Ȥrk Drop** : fichiers, texte et liens vers les Ȥrk autour de toi. Chiffré, sans compte ni cloud, avec un code à 6
+  chiffres pour vérifier.
+- **Ȥrk Onde** : ta page part **par le son**. Ton appareil joue une petite mélodie, l'autre Ȥrk l'entend et ouvre la page.
+- **Machine à remonter le temps** : tourne la molette et tes fenêtres d'il y a une heure, ou d'hier, reviennent.
+
+<table>
+<tr>
+<td width="50%"><img src="images/zrk-drop.jpg" alt="Ȥrk Drop : les appareils autour de soi sur un radar" width="100%" /></td>
+<td width="50%"><img src="images/temps.jpg" alt="La machine à remonter le temps : les fenêtres d'avant empilées en 3D" width="100%" /></td>
+</tr>
+</table>
+
+## Cinéma, réseaux et île
+
+Une vidéo démarre ? Ȥrk te propose le **mode immersif** : une planète percute la page, la salle s'éteint, il ne reste que
+ton film. Tes messages **WhatsApp, Instagram, TikTok, Snapchat, Discord, Telegram, X et Gmail** arrivent en petite
+notification, avec la personne, le réseau et un résumé par l'IA. Et l'**île** garde ta musique, tes téléchargements et ton
+minuteur sous la main.
+
+<table>
+<tr>
+<td width="50%"><img src="images/explosion.gif" alt="La planète percute la page et l'explose en morceaux" width="100%" /></td>
+<td width="50%"><img src="images/immersif.jpg" alt="Le mode immersif avec une notification Snapchat décrite par l'IA" width="100%" /></td>
+</tr>
+</table>
+
+<img src="images/ile.jpg" alt="L'île dynamique ouverte sur une musique, en noir, en verre et en néon" width="100%" />
+
+## Et tout ce qu'un vrai navigateur doit savoir faire
+
+- **Pubs et traqueurs bloqués** d'origine, pages plus légères.
+- **Mode lecture** qui lit la page à voix haute, **écran partagé**, **mode zen**, applis flottantes.
+- **Onglets qui dorment** quand tu ne les regardes pas, avec une limite de mémoire que tu choisis.
+- **Import en un clic** depuis Chrome, Edge, Opera GX, Brave, Vivaldi et Firefox.
+- **Mots de passe** chiffrés sur ton appareil, captures d'écran, téléchargements, historique, fenêtre privée.
+- **Actions rapides** : tape `>` dans la barre d'adresse et fais tout au clavier.
+
+## Premier lancement
+
+Un vrai Ȥrk en 3D à gauche, tes choix à droite : style, fond, réseaux, jeux, voix, IA. Tout ce que tu touches le change en
+direct. Tu peux aussi essayer les fonctions une par une, ou tout passer. En français, en anglais et dans 66 autres langues.
+
+<table>
+<tr>
+<td width="50%"><img src="images/premier-lancement.jpg" alt="Voici Ȥrk : essayer les fonctions ou régler tout de suite" width="100%" /></td>
+<td width="50%"><img src="images/premier-lancement-2.jpg" alt="Le choix du fond d'écran, avec l'aperçu en 3D" width="100%" /></td>
 </tr>
 </table>
 
 <sub>Les langues autres que le français et l'anglais sont traduites automatiquement ; quelques textes restent en anglais.</sub>
 
-## 🎵 Ta musique dans l'île dynamique
+## 📱 Bientôt sur iPhone
 
-Une musique ou une vidéo joue dans un onglet ? Elle s'affiche dans l'île en haut de la fenêtre,
-avec la pochette et un égaliseur. Survole-la : lecture, pause, morceau suivant, volume, aller à
-l'onglet. Style noir, verre ou néon, trois tailles, au centre ou à droite. Elle montre aussi tes
-téléchargements, un minuteur et quand un site utilise ta caméra ou ton micro.
+La même appli, pensée pour le pouce : l'accueil, Social, les 485 IA, les fonctions CSS, et « Hey Ȥrk ».
 
-<img src="images/ile.jpg" alt="L'île dynamique ouverte sur une musique, en style noir, verre et néon" width="100%" />
+<img src="images/telephones.jpg" alt="Ȥrk sur iPhone : l'accueil, Social, le répertoire des IA et les fonctions CSS" width="100%" />
 
-## 🎮 Mode jeu et Ȥrk Control
+---
 
-Tu lances un jeu : Ȥrk se fait tout petit. Il limite sa mémoire et son processeur, endort les onglets
-inutiles, active l'anti-chute d'images et te montre en direct ce qu'il prend à ton PC.
+## Ce qui change par rapport aux autres
 
-<img src="images/jeu.jpg" alt="Le mode jeu de Ȥrk et le panneau Ȥrk Control" width="100%" />
+| | **Ȥrk** | Chrome | Edge | Opera GX | Brave |
+|---|:---:|:---:|:---:|:---:|:---:|
+| Tout changer en CSS, sans coder | ✅ | ❌ | ❌ | mods | ❌ |
+| Décors vivants avec de vrais sons d'ambiance | ✅ | ❌ | ❌ | fonds animés | ❌ |
+| Serveurs, bots, messages chiffrés et appels compris | ✅ | ❌ | ❌ | messageries dans la barre | ❌ |
+| Envoyer une page par le son | ✅ | ❌ | ❌ | ❌ | ❌ |
+| Partager entre appareils sans compte ni cloud | ✅ | compte Google | compte Microsoft | via Opera | ❌ |
+| Messages de tes réseaux résumés par l'IA | ✅ | ❌ | ❌ | ❌ | ❌ |
+| « Hey Ȥrk », claquement de mains, main levée | ✅ | ❌ | ❌ | ❌ | ❌ |
+| Mode cinéma quand une vidéo démarre | ✅ | ❌ | ❌ | ❌ | ❌ |
+| Bloqueur de pubs et de traqueurs intégré | ✅ | ❌ | traqueurs | ✅ | ✅ |
 
-## 🎙️ « Hey Ȥrk »
+<sub>Versions standard, sans extensions, à notre connaissance en décembre 2026.</sub>
 
-Dis « Hey Ȥrk » et pose ta question à voix haute : l'IA de Ȥrk t'écoute et te répond. Bientôt sur
-iPhone, même téléphone verrouillé.
-
-## ⚙️ Tout se règle
-
-Thème (11 thèmes : Liquid Glass, Verre liquide, Cosmos, Néon, Matrix…), couleurs, fond d'écran image ou vidéo,
-île dynamique, onglets en haut ou sur le côté, IA, réseaux, sons, mode immersif, vie privée,
-mots de passe, mods par site, extensions Chrome… et un code `ZRK1:` pour partager ton setup.
-
-<img src="images/reglages.jpg" alt="La page des réglages de Ȥrk et ses sections" width="100%" />
-
-## ⚡ Actions rapides dans la barre d'adresse
-
-Tape `>` pour voir toutes les actions : mode lecture, écran partagé, mode zen, capture, Ȥrk Drop,
-fenêtre privée, historique, mots de passe…
-
-<img src="images/actions.jpg" alt="La liste des actions de Ȥrk dans la barre d'adresse" width="100%" />
-
-## 💬 Ȥrk Social : amis, discussions, appels et serveurs
-
-La deuxième face de Ȥrk, à un clic de la recherche. Un pseudo et un code (facultatif) suffisent pour
-retrouver ton compte sur tous tes appareils. Ajoute des amis, discute en chiffré de bout en bout
-(photos et petits fichiers compris), appelle en vocal ou en vidéo, rejoins des serveurs avec leurs
-salons et leurs liens d'invitation. Ton profil se personnalise entièrement : bannière, avatar,
-police, statut, appli en cours, liens, CSS et plus de 10 000 décorations animées.
-Crée ton serveur en trois clics à partir d'un modèle : salons, vocaux, rôles et permissions,
-emojis, règles, protection anti-raid.
-
-<img src="images/social.jpg" alt="Un serveur Ȥrk Gaming tout juste créé et une discussion privée chiffrée" width="100%" />
-
-## 📡 Ȥrk Drop : partage instantané, chiffré, sans compte
-
-Envoie des fichiers, du texte ou un lien à un autre ordinateur qui a Ȥrk, sur le même réseau. Les
-appareils autour apparaissent comme des planètes sur un radar ; l'autre accepte, et c'est envoyé.
-Chiffré de bout en bout (Noise, ChaCha20-Poly1305), avec un code à 6 chiffres pour vérifier.
-
-<img src="images/zrk-drop.jpg" alt="Ȥrk Drop : le radar des appareils autour de soi" width="100%" />
-
-## 📖 Mode lecture avec voix
-
-`F9` ou `Ctrl+Alt+R` : le texte de la page seul, en grand, sans pubs ni menus. « Écouter » te le
-lit à voix haute.
-
-<img src="images/lecture.jpg" alt="Le mode lecture de Ȥrk" width="100%" />
-
-## ✨ Et aussi
-
-- **Bouton Retour** qui suit vraiment ton historique, même d'un site à l'autre.
-- **Écran partagé** : deux onglets côte à côte. **Mode zen** (`Ctrl+Maj+F`) : plus aucune barre.
-- **Capture d'écran** (`Ctrl+Maj+S`) d'une zone, à copier ou enregistrer.
-- **Gestes de la souris** : clic droit maintenu ← précédent, → suivant, ↓ nouvel onglet.
-- **Import en un clic** depuis Chrome, Edge, Opera GX, Brave, Vivaldi et Firefox : favoris et
-  tous les onglets ouverts.
-- **Gestionnaire de mots de passe chiffré**.
-- **Assistant IA** (`Ctrl+Maj+A`) qui lit la page : 100 % local avec Ollama, ou avec ta clé Groq,
-  OpenAI ou Anthropic.
-- **Onglets en veille** : les onglets inutilisés libèrent leur mémoire tout seuls.
-- **Animations partout** : onglets, boutons, notifications, fond qui défile, sons cosmiques (désactivables).
+**Tes sites marchent.** Sur Windows, Ȥrk affiche les pages avec WebView2, le moteur Chromium de Microsoft Edge : ce qui
+marche dans Edge marche dans Ȥrk, sans embarquer une deuxième copie de Chromium. C'est pour ça qu'il est si léger.
 
 ## 🔒 Sécurité
 
-- **Tes mots de passe et tes clés d'IA sont chiffrés** sur ton ordinateur (ChaCha20-Poly1305 ; sur
-  Windows, la clé elle-même est protégée par ton compte Windows).
-- **Chaque mise à jour est signée** : Ȥrk refuse tout fichier qui ne vient pas de Ȥrk Team.
-- **Les pages web restent enfermées** : un site ne peut ni lire l'interface de Ȥrk ni changer
-  l'adresse affichée.
-- **Sans compte** pour naviguer ; les discussions Social sont chiffrées de bout en bout.
+- **Mots de passe et clés d'IA chiffrés** sur ton appareil (ChaCha20-Poly1305 ; sur Windows, la clé est elle-même
+  protégée par ton compte Windows).
+- **Mises à jour signées** : Ȥrk refuse tout fichier qui ne vient pas de Ȥrk Team.
+- **Interface scellée** : ses fichiers sont chiffrés dans l'appli et ouverts seulement en mémoire.
+- **Pages enfermées** : un site ne peut ni lire l'interface de Ȥrk ni changer l'adresse affichée.
+- **Sans compte** pour naviguer. Les messages privés de Social sont chiffrés de bout en bout.
 
 ---
 
@@ -202,42 +219,36 @@ lit à voix haute.
 
 ### 🪟 Windows
 
-1. **Télécharge** [`Zrk-Setup-windows-x64.exe`](download/Zrk-Setup-windows-x64.exe?raw=true) (5 Mo).
+1. **Télécharge** [`Zrk-Setup-windows-x64.exe`](download/Zrk-Setup-windows-x64.exe?raw=true) (13 Mo).
 2. **Double-clique** dessus, puis **« Installer »**. Pas besoin des droits administrateur.
-3. Si Windows affiche **« Windows a protégé votre ordinateur »** : clique sur
-   **« Informations complémentaires »** puis **« Exécuter quand même »**. Ce message apparaît pour
-   tout nouveau logiciel qui n'a pas encore de certificat de signature payant.
+3. Si Windows affiche **« Windows a protégé votre ordinateur »** : **« Informations complémentaires »**, puis
+   **« Exécuter quand même »**. Ce message apparaît pour tout nouveau logiciel sans certificat payant.
 
-Windows 10 ou 11, 64 bits. Ȥrk utilise Microsoft Edge WebView2, déjà présent sur Windows 11 et les
-Windows 10 à jour ; s'il manque, l'installeur le télécharge.
+Windows 10 ou 11, 64 bits. Ȥrk utilise Microsoft Edge WebView2, déjà présent sur Windows 11 et les Windows 10 à jour ;
+s'il manque, l'installeur le télécharge.
 
 ### 🐧 Linux
 
 | Format | Fichier | Installer |
 |---|---|---|
-| **AppImage** (toutes les distributions, se met à jour toute seule) | [`Zrk-linux-x86_64.AppImage`](download/Zrk-linux-x86_64.AppImage?raw=true) (80 Mo) | `chmod +x Zrk-linux-x86_64.AppImage` puis double-clic |
-| **.deb** (Ubuntu, Debian, Mint…) | [`Zrk-linux-amd64.deb`](download/Zrk-linux-amd64.deb?raw=true) (5 Mo) | `sudo apt install ./Zrk-linux-amd64.deb` |
-| **.rpm** (Fedora, openSUSE…) | [`Zrk-linux-x86_64.rpm`](download/Zrk-linux-x86_64.rpm?raw=true) (5 Mo) | `sudo dnf install ./Zrk-linux-x86_64.rpm` |
+| **AppImage** (se met à jour toute seule) | [`Zrk-linux-x86_64.AppImage`](download/Zrk-linux-x86_64.AppImage?raw=true) (93 Mo) | `chmod +x Zrk-linux-x86_64.AppImage` puis double-clic |
+| **.deb** (Ubuntu, Debian, Mint…) | [`Zrk-linux-amd64.deb`](download/Zrk-linux-amd64.deb?raw=true) (14 Mo) | `sudo apt install ./Zrk-linux-amd64.deb` |
+| **.rpm** (Fedora, openSUSE…) | [`Zrk-linux-x86_64.rpm`](download/Zrk-linux-x86_64.rpm?raw=true) (14 Mo) | `sudo dnf install ./Zrk-linux-x86_64.rpm` |
 
 ### 🍎 Mac
 
-1. **Télécharge** [`Zrk-macOS-universal.dmg`](download/Zrk-macOS-universal.dmg?raw=true) (Mac Intel et Apple Silicon).
+1. **Télécharge** [`Zrk-macOS-universal.dmg`](download/Zrk-macOS-universal.dmg?raw=true) (Intel et Apple Silicon).
 2. **Ouvre-le** et glisse **Ȥrk** dans **Applications**.
-3. Au premier lancement, macOS peut dire qu'il ne peut pas vérifier l'app (elle n'a pas encore de
-   certificat Apple payant) : ouvre **Réglages Système → Confidentialité et sécurité**, puis
-   **« Ouvrir quand même »** en face de Ȥrk.
+3. Au premier lancement, macOS peut dire qu'il ne peut pas vérifier l'app (pas encore de certificat Apple payant) :
+   **Réglages Système → Confidentialité et sécurité**, puis **« Ouvrir quand même »** en face de Ȥrk.
 
-macOS 11 ou plus récent. Ensuite, Ȥrk se met à jour tout seul, comme sur Windows et Linux.
+macOS 11 ou plus récent. Sur Mac, les nouveautés arrivent toutes seules au démarrage suivant.
 
-### 🔄 Mises à jour automatiques
+### 🔄 Les mises à jour
 
-Ȥrk vérifie tout seul s'il existe une nouvelle version, la télécharge en silence et l'installe :
-tu as toujours la dernière version, sans rien faire. Les nouveautés de l'interface arrivent même
-sans réinstaller (Ȥrk Live), au prochain démarrage. Chaque mise à jour est signée : Ȥrk refuse
-tout fichier qui ne vient pas de Ȥrk Team. (Avec le `.deb` ou le `.rpm`, Ȥrk te prévient et tu
-mets à jour avec ton gestionnaire de paquets.)
-
----
+Tu n'as rien à faire. Ȥrk regarde tout seul s'il y a du nouveau et le met en place sans se fermer. Pour vérifier tout de
+suite : **Réglages → Mises à jour**. (Avec le `.deb` ou le `.rpm`, le moteur se met à jour par ton gestionnaire de
+paquets.)
 
 ## ⌨️ Raccourcis clavier
 
@@ -246,8 +257,8 @@ mets à jour avec ton gestionnaire de paquets.)
 | Nouvel onglet / fermer l'onglet | `Ctrl+T` / `Ctrl+W` |
 | Rouvrir l'onglet fermé | `Ctrl+Maj+T` |
 | Fenêtre privée | `Ctrl+Maj+N` |
-| Barre d'adresse et actions rapides | `Ctrl+L` ou `Ctrl+K` (puis `>`) |
-| Mode lecture | `F9` ou `Ctrl+Alt+R` |
+| Barre d'adresse et actions rapides | `Ctrl+L` ou `Ctrl+K`, puis `>` |
+| Mode lecture, avec voix | `F9` ou `Ctrl+Alt+R` |
 | Mode zen | `Ctrl+Maj+F` |
 | Capture d'écran | `Ctrl+Maj+S` |
 | Assistant IA | `Ctrl+Maj+A` |
@@ -260,30 +271,32 @@ mets à jour avec ton gestionnaire de paquets.)
 
 **Ȥrk** est fait par **Ȥrk Team** · [varhex.com](https://varhex.com)
 
+<sub>Captures de la vraie interface, avec des données d'exemple. Sons et musiques : <a href="ambiance/CREDITS.md">crédits</a>.
+Reconnaissance de la voix : <a href="voice/CREDITS.md">crédits</a>. Les logos appartiennent à leurs marques.</sub>
+
 </div>
 
 <details>
 <summary><b>English</b></summary>
 
-### Ȥrk, the floating, ultra-light browser
+### Ȥrk, the ultra-light browser you can change completely
 
-A browser written in Rust for Windows, Linux and Mac, in 68 languages, with silent signed
-automatic updates. On Windows it renders pages with WebView2, the Chromium engine of Microsoft
-Edge, so every site that works in Chrome or Edge works in Ȥrk.
+Written in Rust for Windows, Linux and Mac, in 68 languages. On Windows it shows pages with WebView2, the Chromium engine
+of Microsoft Edge, so every site that works in Edge works in Ȥrk.
 
-**What's different**: an immersive cinema mode when a video starts (a planet smashes the page, the
-room goes dark, cinema seats appear), messages from WhatsApp, Instagram, TikTok, Snapchat and more
-shown in Ȥrk with an AI summary, an animated Liquid Glass design (scrolling colour capsules, floating
-buttons, a glass clock), a 20-second intro and a guided setup, a dynamic island,
-Ȥrk Drop (encrypted sharing with the Ȥrk computers around you, no account, no cloud), a built-in ad
-and tracker blocker, quick actions in the address bar (`>`), a reading mode that reads aloud, split
-screen, zen mode, screenshots, mouse gestures, one-click import from Chrome, Edge, Opera GX, Brave,
-Vivaldi and Firefox, an encrypted password manager and an AI assistant.
+**What's in it**: living backgrounds with real ambient sounds (a stormy bedroom, a snowy chalet, a forest cabin), your own
+photo or video behind everything, 22 CSS functions explained and switched on with a tap, 11 themes, « Hey Ȥrk » (or two
+claps, or a raised hand), a directory of 485 AIs, servers with their own page and bots in JavaScript or Python, end-to-end
+encrypted messages and calls, a gaming hub (Xbox, PlayStation, Epic, Steam, Roblox…), Ȥrk Drop (encrypted sharing with the
+Ȥrk devices around you), Ȥrk Onde (send a page by sound), a time machine for your tabs, a cinema mode, messages from your
+networks summed up by AI, a dynamic island, an ad and tracker blocker, a reading mode that reads aloud, split screen, zen
+mode, one-click import from Chrome, Edge, Opera GX, Brave, Vivaldi and Firefox, and an encrypted password manager.
 
-**Install**: Windows: download [`Zrk-Setup-windows-x64.exe`](download/Zrk-Setup-windows-x64.exe?raw=true)
-and run it (if SmartScreen appears: *More info* → *Run anyway*). Linux: the
-[AppImage](download/Zrk-linux-x86_64.AppImage?raw=true), [.deb](download/Zrk-linux-amd64.deb?raw=true)
-or [.rpm](download/Zrk-linux-x86_64.rpm?raw=true). Mac: the [disk image](download/Zrk-macOS-universal.dmg?raw=true). Coming soon to the App Store, Google Play, the Meta
-Quest Store and the Microsoft Store.
+**Updates** are signed and put in place by themselves, without closing Ȥrk.
+
+**Install**: Windows: [`Zrk-Setup-windows-x64.exe`](download/Zrk-Setup-windows-x64.exe?raw=true) (if SmartScreen appears:
+*More info* → *Run anyway*). Linux: the [AppImage](download/Zrk-linux-x86_64.AppImage?raw=true),
+[.deb](download/Zrk-linux-amd64.deb?raw=true) or [.rpm](download/Zrk-linux-x86_64.rpm?raw=true). Mac: the
+[disk image](download/Zrk-macOS-universal.dmg?raw=true). Coming soon to iPhone and Android.
 
 </details>

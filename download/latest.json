@@ -1,23 +1,15 @@
 {
-  "version": "0.5.0",
-  "notes": "Ȥrk 0.5 : Ȥrk Live (l'interface reçoit les nouveautés toute seule, sans rien réinstaller), mises à jour automatiques aussi sur Mac, applis flottantes, clés d'IA chiffrées, nouveau look Liquid Glass, Social avec journal de modération et rappels (/rappel).",
-  "pub_date": "2026-12-21T21:46:52Z",
+  "version": "0.7.0",
+  "notes": "Ȥrk 0.7 : mises à jour sans fermer Ȥrk, interface scellée dans l'appli, décors vivants avec leurs sons, 22 fonctions CSS expliquées, ta photo en fond, répertoire de 485 IA, serveurs avec leur page et leurs bots, mode jeu, première configuration en 3D.",
+  "pub_date": "2026-12-23T01:12:55Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURldyN1htR2hqTHRxYy8vK3hjRWZLWHA0bWx3d3FGdHZkMzQrb25iYjN5OFZCRUZxY3BjZWt0b3dTUzZPT0RndmtEN0UvVWRhSzdZTWU0bjhCYnFrbDdiVnV6RGhnR2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODg5MTkwCWZpbGU6WnJrXzAuNS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuMApETVVpVWo2OVZIbkx6RnhMa2tkVG4xcGc4VUtBZ2w2SWZqY1plN21ITG9KWkdEeVp0RU1QOTRnVzlsUlVrdzhKZ1ZkODRwUUZOVi9rUU45eGZpVGZCZz09Cg==",
-      "url": "https://github.com/rkfteamdiscord-afk/zrk-browser/releases/download/zrk-v0.5.0/Zrk-windows-x64-update.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURldyN1htR2hqTHVJVUR6Z0tHekVvQWhsYUsxYXVwNkcyemlZTzVIMmVYT2ZRdHEzNUJSNk9wVEs4RXc5Skt1NEF1MHBGckF3TmFiQnd4RXJOMHVOc1pvVnQxSEVzY3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTg3NzQ5CWZpbGU6WnJrXzAuNy4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMAppcHVuNStQRUFzMFNBSmVXTDNQVFVZNll2ZHZRUGRtSU9veXpEVm9FMEJsQ3BIaHp5NVhwWGRaLzVrdUovUURGNTk3dFZWYjhSTlZEdjZzNHovS2xEQT09Cg==",
+      "url": "https://github.com/rkfteamdiscord-afk/zrk-browser/releases/download/zrk-v0.7.0/Zrk-windows-x64-update.exe"
     },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURldyN1htR2hqTHJaamZkVWFOL04zeWFheU9kU2JLa3p2MDRzUy8zclVLM3BtTmtQZWN0dUJDNTZ2a3BKVnNheXRUWWdVTXhXZk1jb0Jyb1ZiaSs0am5kcjd3UnkwN3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODg5NDQ4CWZpbGU6WnJrXzAuNS4wX2FtZDY0LkFwcEltYWdlCXZlcnNpb246MC41LjAKckxiL0pORytBanJFZ0txZ0ZENzI3SE1EanNVbVVabHVzVy9BWlNsVklXRVB3bTJ2em1RNlpidFQ5UXFCZ0ZNQ0dVZjRKTWJ1Q3FKbGh1aDRGcCtRREE9PQo=",
-      "url": "https://github.com/rkfteamdiscord-afk/zrk-browser/releases/download/zrk-v0.5.0/Zrk-linux-x86_64.AppImage"
-    },
-    "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURldyN1htR2hqTGtHcXkzbTNyWHBWZ3FqamQ1K3F5YjI5UXdka0VMQitWR3NuOHNUWTlRbTZPZytlK0xZcXlvR2VYUWZXRkRiamNoWGo0MXF4SVlGbVJXallJdDlkK2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODg5NTkwCWZpbGU6WnJrLW1hY09TLXVuaXZlcnNhbC5hcHAudGFyLmd6CnBpaElsV29VVnFwYm9tVXU5Q1FkeER4Z0RFYzhkN0tmdE1RUloxN08xdGpBWEJTR3RNNEhkTXVpcDE4UnpRSFU2RjJDVmo0WmFSb1UxaUUrc1ZidkR3PT0K",
-      "url": "https://github.com/rkfteamdiscord-afk/zrk-browser/releases/download/zrk-v0.5.0/Zrk-macOS-universal.app.tar.gz"
-    },
-    "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURldyN1htR2hqTGtHcXkzbTNyWHBWZ3FqamQ1K3F5YjI5UXdka0VMQitWR3NuOHNUWTlRbTZPZytlK0xZcXlvR2VYUWZXRkRiamNoWGo0MXF4SVlGbVJXallJdDlkK2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODg5NTkwCWZpbGU6WnJrLW1hY09TLXVuaXZlcnNhbC5hcHAudGFyLmd6CnBpaElsV29VVnFwYm9tVXU5Q1FkeER4Z0RFYzhkN0tmdE1RUloxN08xdGpBWEJTR3RNNEhkTXVpcDE4UnpRSFU2RjJDVmo0WmFSb1UxaUUrc1ZidkR3PT0K",
-      "url": "https://github.com/rkfteamdiscord-afk/zrk-browser/releases/download/zrk-v0.5.0/Zrk-macOS-universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURldyN1htR2hqTHFremVDS05GZzBlR0YvWTEveHFTUi81RDhsa243YkhuQ1dvaTFWRG9zakwvL1ZaSFVIc0dyQVNvcW40Vjg2cXU5a2FVeTRZOEcxRndPMnBaNmdkOXdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTg3OTkyCWZpbGU6WnJrXzAuNy4wX2FtZDY0LkFwcEltYWdlCXZlcnNpb246MC43LjAKUkM4OGQrSUY3MXJrdmViOExneHNKZkZmZEQ3ZXBTOWh3Q2xjSkZWaXJzZlM0aVlGKzIyaUpOUmJuNmZwME5mSUZoc0EzbUZIeXFhcXc3enJJKzg4RHc9PQo=",
+      "url": "https://github.com/rkfteamdiscord-afk/zrk-browser/releases/download/zrk-v0.7.0/Zrk-linux-x86_64.AppImage"
     }
   }
 }
