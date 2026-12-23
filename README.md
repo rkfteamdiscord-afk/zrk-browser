@@ -18,16 +18,18 @@
 
 </div>
 
-## Nouveau dans Ȥrk 0.7
+## Nouveau dans Ȥrk 0.8
 
-- **Mise à jour sans fermer Ȥrk.** La nouvelle version se met en place en une seconde, tes pages restent ouvertes.
-- **Décors vivants** : une chambre sous l'orage, un chalet sous la neige, une cabane en forêt, avec leurs vrais sons.
-- **22 fonctions CSS expliquées** : tu touches, tu règles, le navigateur change. Pas besoin de savoir coder.
-- **Ta photo partout** : derrière le navigateur, sur ton profil, dans ton serveur.
-- **Répertoire de 485 IA**, rangées par ce qu'elles font.
-- **Serveurs** avec leur propre page, leurs bots en JavaScript ou en Python, et cinq serveurs officiels déjà ouverts.
-- **Mode jeu** : Xbox, PlayStation, Epic, Steam, Roblox… au même endroit, avec les invitations.
-- **Première configuration en 3D** : tu vois ton navigateur changer pendant que tu choisis.
+- **Un lancement en 3D de deux secondes**, sur toutes les plateformes. Un toucher le passe.
+- **Encore plus léger** : quand tu ne touches à rien, les animations se reposent et Ȥrk ne consomme presque plus rien.
+- **Ton code dans le navigateur** : en CSS, en **JavaScript** ou en **Python**. Une carte sur l'accueil, un bouton qui ouvre
+  tous tes sites, des couleurs qui changent avec l'heure… Six exemples prêts à essayer.
+- **Tes bots en quatre langages** : JavaScript (`zrk.js`), Python, le langage **Ȥrk** (des phrases) et l'essentiel de Rust. Avec des
+  embeds libres : vidéo, menus, formulaires, boutons, HTML et CSS.
+- **Une page Développeurs** : tes applications, leur équipe, leur lien d'invitation, et un dossier prêt pour les hébergeurs de
+  bots (Node.js ou Python) pour rester en ligne 24 h/24.
+- **Social** : Moments de 24 heures, messages vocaux avec effets de voix, groupes privés, réactions, réponses, et le vrai
+  **Discord** à l'intérieur.
 
 ---
 
@@ -60,6 +62,11 @@ ses réglages. Tu vois le résultat tout de suite. Tu sais coder ? Pars de zéro
 navigateur, tes serveurs et ton profil**.
 
 <img src="images/style.jpg" alt="La page Ton style : 22 fonctions CSS expliquées, avec un aperçu en direct" width="100%" />
+
+Envie d'aller plus loin ? Écris du **JavaScript** ou du **Python** : ton code démarre avec Ȥrk, dans une boîte fermée qui ne
+voit ni tes pages, ni tes comptes, ni tes mots de passe.
+
+<img src="images/code.jpg" alt="Ton style, onglet JavaScript : un compte à rebours écrit à droite, affiché à gauche" width="100%" />
 
 ## « Hey Ȥrk »
 
@@ -94,9 +101,14 @@ Les **100 premiers serveurs** gardent le badge **Fondateur**, avec leur numéro.
 </tr>
 <tr>
 <td align="center"><sub>L'atelier de ton serveur</sub></td>
-<td align="center"><sub>Tes bots, en JavaScript ou en Python, essayés avant de publier</sub></td>
+<td align="center"><sub>Tes bots, essayés avant de publier</sub></td>
 </tr>
 </table>
+
+**Pour les développeurs.** Crée ton bot, essaie-le dans l'éditeur, invite-le sur ton serveur ou donne son lien. La console dit
+ce qui ne va pas, avec la ligne.
+
+<img src="images/developpeurs.jpg" alt="La page Développeurs : l'application d'un bot, ce qu'il reste à faire et où il est installé" width="100%" />
 
 **Il y a déjà du monde à qui parler.** Zibo, Nova, Pixel, Mika et Zed sont des **personnages écrits par Ȥrk**, et c'est
 marqué. Ils jouent avec toi au morpion, au puissance 4, au quiz, te proposent des styles ou de la musique.
@@ -222,7 +234,7 @@ marche dans Edge marche dans Ȥrk, sans embarquer une deuxième copie de Chromiu
 
 ### 🪟 Windows
 
-1. **Télécharge** [`Zrk-Setup-windows-x64.exe`](download/Zrk-Setup-windows-x64.exe?raw=true) (13 Mo).
+1. **Télécharge** [`Zrk-Setup-windows-x64.exe`](download/Zrk-Setup-windows-x64.exe?raw=true) (8 Mo).
 2. **Double-clique** dessus, puis **« Installer »**. Pas besoin des droits administrateur.
 3. Si Windows affiche **« Windows a protégé votre ordinateur »** : **« Informations complémentaires »**, puis
    **« Exécuter quand même »**. Ce message apparaît pour tout nouveau logiciel sans certificat payant.
@@ -234,9 +246,11 @@ s'il manque, l'installeur le télécharge.
 
 | Format | Fichier | Installer |
 |---|---|---|
-| **AppImage** (se met à jour toute seule) | [`Zrk-linux-x86_64.AppImage`](download/Zrk-linux-x86_64.AppImage?raw=true) (93 Mo) | `chmod +x Zrk-linux-x86_64.AppImage` puis double-clic |
-| **.deb** (Ubuntu, Debian, Mint…) | [`Zrk-linux-amd64.deb`](download/Zrk-linux-amd64.deb?raw=true) (14 Mo) | `sudo apt install ./Zrk-linux-amd64.deb` |
-| **.rpm** (Fedora, openSUSE…) | [`Zrk-linux-x86_64.rpm`](download/Zrk-linux-x86_64.rpm?raw=true) (14 Mo) | `sudo dnf install ./Zrk-linux-x86_64.rpm` |
+| **AppImage** (se met à jour toute seule) | [`Zrk-linux-x86_64.AppImage`](download/Zrk-linux-x86_64.AppImage?raw=true) (88 Mo) | `chmod +x Zrk-linux-x86_64.AppImage` puis double-clic |
+| **.deb** (Ubuntu, Debian, Mint…) | [`Zrk-linux-amd64.deb`](download/Zrk-linux-amd64.deb?raw=true) (10 Mo) | `sudo apt install ./Zrk-linux-amd64.deb` |
+| **.rpm** (Fedora, openSUSE…) | [`Zrk-linux-x86_64.rpm`](download/Zrk-linux-x86_64.rpm?raw=true) (10 Mo) | `sudo dnf install ./Zrk-linux-x86_64.rpm` |
+
+**Consoles** : sur une console où tu as installé Linux (64 bits), tu peux tenter l'AppImage. Nous ne l'avons pas encore essayée.
 
 ### 🍎 Mac
 
@@ -289,7 +303,8 @@ of Microsoft Edge, so every site that works in Edge works in Ȥrk.
 
 **What's in it**: living backgrounds with real ambient sounds (a stormy bedroom, a snowy chalet, a forest cabin), your own
 photo or video behind everything, 22 CSS functions explained and switched on with a tap, 11 themes, « Hey Ȥrk » (or two
-claps, or a raised hand), a directory of 485 AIs, servers with their own page and bots in JavaScript or Python, end-to-end
+claps, or a raised hand), a directory of 485 AIs, servers with their own page, bots in JavaScript, Python, Rust or plain sentences, a
+developers' page, your own JavaScript or Python inside the browser, end-to-end
 encrypted messages and calls, a gaming hub (Xbox, PlayStation, Epic, Steam, Roblox…), Ȥrk Drop (encrypted sharing with the
 Ȥrk devices around you), Ȥrk Onde (send a page by sound), a time machine for your tabs, a cinema mode, messages from your
 networks summed up by AI, a dynamic island, an ad and tracker blocker, a reading mode that reads aloud, split screen, zen
