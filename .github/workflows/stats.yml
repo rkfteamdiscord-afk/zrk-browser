@@ -1,0 +1,65 @@
+# Once an hour: reads GitHub's own public counters (downloads of each release, stars) and keeps one line per day on the
+# "stats" branch.
+name: Compter les téléchargements
+on:
+  schedule:
+    - cron: "7 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/stats.yml"]
+permissions:
+  contents: write
+concurrency: stats
+jobs:
+  count:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          R: ${{ github.repository }}
+        run: |
+          U="https://x-access-token:$GH_TOKEN@github.com/$R"
+          git clone -q --depth 1 --branch stats "$U" s 2>/dev/null || { git init -q s; git -C s checkout -q --orphan stats; git -C s remote add origin "$U"; }
+          gh api "repos/$R/releases?per_page=100" > r.json
+          gh api "repos/$R" > i.json
+          python3 - <<'PY'
+          import json, math, os, struct, time, zlib
+          KIND = [("windows", lambda n: "Setup" in n and n.endswith(".exe")), ("mac", lambda n: n.endswith(".dmg")), ("linux", lambda n: n.endswith((".AppImage", ".deb", ".rpm"))), ("android", lambda n: n.endswith(".apk")), ("iphone", lambda n: n.endswith(".ipa")), ("maj", lambda n: "update" in n and n.endswith(".exe") or n.endswith(".app.tar.gz"))]
+          total, by = {}, {}
+          for r in json.load(open("r.json")):
+              v = r["tag_name"].removeprefix("zrk-v")
+              for a in r["assets"]:
+                  k = next((k for k, f in KIND if f(a["name"])), None)
+                  if k:
+                      total[k] = total.get(k, 0) + a["download_count"]
+                      if k != "maj":
+                          by[v] = by.get(v, 0) + a["download_count"]
+          info = json.load(open("i.json"))
+          try:
+              old = json.load(open("s/stats.json"))
+          except Exception:
+              old = {}
+          day = int(time.time() // 86400)
+          days = [d for d in old.get("days", []) if d[0] != day] + [[day, {k: n for k, n in total.items() if k != "maj"}]]
+          new = {"total": total, "by": by, "stars": info["stargazers_count"], "forks": info["forks_count"], "days": days[-400:]}
+          if {k: v for k, v in old.items() if k != "at"} != new:
+              new["at"] = int(time.time())
+              text = json.dumps(new, separators=(",", ":"))
+              open("s/stats.json", "w").write(text)
+              # The same numbers as a picture (three bytes per point), so that the app can read them.
+              body = text.encode()
+              data = struct.pack(">I", len(body)) + body
+              w = math.ceil(math.sqrt(len(data) / 3))
+              h = math.ceil(len(data) / 3 / w)
+              data = data.ljust(w * h * 3, b"\0")
+              rows = b"".join(b"\0" + data[y * w * 3 : (y + 1) * w * 3] for y in range(h))
+              chunk = lambda t, d: struct.pack(">I", len(d)) + t + d + struct.pack(">I", zlib.crc32(t + d))
+              open("s/stats.png", "wb").write(b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", struct.pack(">IIBBBBB", w, h, 8, 2, 0, 0, 0)) + chunk(b"IDAT", zlib.compress(rows, 9)) + chunk(b"IEND", b""))
+          PY
+          cd s
+          git add -A
+          git diff --cached --quiet && exit 0
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Téléchargements"
+          git push -q origin stats

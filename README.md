@@ -212,6 +212,9 @@ marche dans Edge marche dans Ȥrk, sans embarquer une deuxième copie de Chromiu
 - **Interface scellée** : ses fichiers sont chiffrés dans l'appli et ouverts seulement en mémoire.
 - **Pages enfermées** : un site ne peut ni lire l'interface de Ȥrk ni changer l'adresse affichée.
 - **Sans compte** pour naviguer. Les messages privés de Social sont chiffrés de bout en bout.
+- **Statistiques anonymes** : Ȥrk compte les appareils (version, plateforme, pays d'après le fuseau horaire, langue, fonctions
+  activées, nombre de serveurs et de bots créés). Jamais ton nom, tes pages ni tes messages. C'est chiffré, tu peux voir ce qui
+  part et tout couper dans *Réglages › Confidentialité*.
 
 ---
 
