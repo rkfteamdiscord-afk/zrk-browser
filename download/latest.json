@@ -10,6 +10,14 @@
     "linux-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURldyN1htR2hqTHBGUE5uRytTUnBML2dLUjM0RUF0b1ozZ05TQmdlZEdRVWRoTExwSlhJdjJFT3FBaXBuWjdZb1l4Z3NTK2RZbEg0dDFCZWppU2pyU3dlTFhXNG1Gbmc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTM0NTY0CWZpbGU6WnJrXzAuOS4wX2FtZDY0LkFwcEltYWdlCXZlcnNpb246MC45LjAKK0hSb1hmdWticktSMzE3bE5WMDVTTENNcVdWWGREL1NqV1JvcXN1cnRRMEZ3Qms2dHFyWnlBN04vcHpTQXlEbHNaSG1iNTEzUUtTRS9iLy9WMUMrQ3c9PQo=",
       "url": "https://github.com/rkfteamdiscord-afk/zrk-browser/releases/download/zrk-v0.9.0/Zrk-linux-x86_64.AppImage"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURldyN1htR2hqTHZIa1l6cG9icW5qYTZmYnRTcndXd0x6Nmxnc0JkTUZnWXcrNk5MVmJidUxjb0xsWXlFQ2pDSStZRUFOelB4czFjT3VHaTVmMy9hTUhhRUVUL1hYblFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTQ4NjQ1CWZpbGU6WnJrLW1hY09TLXVuaXZlcnNhbC5hcHAudGFyLmd6CngreS9FNDFnclpjTVRBY05mb2FvM2tLQ1A2WXRUQnZyRjNUZHNsQ1ZiZEo3aG1tSURPRzQwWkhJdEF1c3d1YXFnMzI4T1RyNVhISmhFR2VSWmFmSUN3PT0K",
+      "url": "https://github.com/rkfteamdiscord-afk/zrk-browser/releases/download/zrk-v0.9.0/Zrk-macOS-universal.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURldyN1htR2hqTHZIa1l6cG9icW5qYTZmYnRTcndXd0x6Nmxnc0JkTUZnWXcrNk5MVmJidUxjb0xsWXlFQ2pDSStZRUFOelB4czFjT3VHaTVmMy9hTUhhRUVUL1hYblFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTQ4NjQ1CWZpbGU6WnJrLW1hY09TLXVuaXZlcnNhbC5hcHAudGFyLmd6CngreS9FNDFnclpjTVRBY05mb2FvM2tLQ1A2WXRUQnZyRjNUZHNsQ1ZiZEo3aG1tSURPRzQwWkhJdEF1c3d1YXFnMzI4T1RyNVhISmhFR2VSWmFmSUN3PT0K",
+      "url": "https://github.com/rkfteamdiscord-afk/zrk-browser/releases/download/zrk-v0.9.0/Zrk-macOS-universal.app.tar.gz"
     }
   }
 }
