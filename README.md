@@ -18,18 +18,17 @@
 
 </div>
 
-## Nouveau dans Ȥrk 0.8
+## Nouveau dans Ȥrk 0.9
 
-- **Un lancement en 3D de deux secondes**, sur toutes les plateformes. Un toucher le passe.
-- **Encore plus léger** : quand tu ne touches à rien, les animations se reposent et Ȥrk ne consomme presque plus rien.
-- **Ton code dans le navigateur** : en CSS, en **JavaScript** ou en **Python**. Une carte sur l'accueil, un bouton qui ouvre
-  tous tes sites, des couleurs qui changent avec l'heure… Six exemples prêts à essayer.
-- **Tes bots en quatre langages** : JavaScript (`zrk.js`), Python, le langage **Ȥrk** (des phrases) et l'essentiel de Rust. Avec des
-  embeds libres : vidéo, menus, formulaires, boutons, HTML et CSS.
-- **Une page Développeurs** : tes applications, leur équipe, leur lien d'invitation, et un dossier prêt pour les hébergeurs de
-  bots (Node.js ou Python) pour rester en ligne 24 h/24.
-- **Social** : Moments de 24 heures, messages vocaux avec effets de voix, groupes privés, réactions, réponses, et le vrai
-  **Discord** à l'intérieur.
+- **La page Jeux**, à côté de Recherche et de Social : une arrivée animée, tes potes Ȥrk et Discord avec leur jeu du moment,
+  un test de connexion et un écran de jeu avec des vidéos, des conseils et des quêtes.
+- **L'antivirus Ȥrk** : une pastille verte, orange ou rouge à côté du nom de chaque site, chaque téléchargement vérifié,
+  une quarantaine et une analyse de fichiers.
+- **Discord, WhatsApp, Snapchat et Instagram dans une seule liste**, avec tes serveurs Discord à côté des serveurs Ȥrk.
+- **Ton Robotmoji** : un personnage que tu habilles, pour ton profil et tes stickers.
+- **Un cinéma refait** : le logo s'éteint, la salle apparaît, et l'écran prend presque toute la place.
+- **Les onglets à gauche** d'origine. Tu peux les remettre en haut, avec un aperçu en direct.
+- **Un premier réglage bien plus complet**, et une sécurité renforcée partout.
 
 ---
 
@@ -88,6 +87,11 @@ pour que ton IA écrive mieux.
 La deuxième face de Ȥrk. Un pseudo et un code suffisent, sans e-mail ni numéro. Les messages privés sont **chiffrés de
 bout en bout**, les appels vocaux et vidéo sont compris.
 
+<img src="images/social.jpg" alt="Ȥrk Social : les messageries et les serveurs Discord mélangés aux discussions Ȥrk" width="100%" />
+
+**Tes réseaux au même endroit.** Discord, WhatsApp, Snapchat et Instagram s'ouvrent dans Social, dans la même liste que tes
+discussions Ȥrk. Tu te connectes sur leur vrai site : Ȥrk ne voit jamais tes mots de passe.
+
 <img src="images/decouvrir.jpg" alt="La page Découvrir : cinq serveurs officiels et les serveurs créés par les membres" width="100%" />
 
 **Ton serveur, entièrement à toi.** Un assistant te guide en quelques étapes. Ensuite, un atelier complet : rôles,
@@ -124,7 +128,9 @@ marqué. Ils jouent avec toi au morpion, au puissance 4, au quiz, te proposent d
 </tr>
 </table>
 
-## Mode jeu
+## Jeux
+
+<img src="images/page-jeux.jpg" alt="La page Jeux de Ȥrk" width="100%" />
 
 Tes plateformes, tes pseudos, tes potes et l'état des serveurs de jeu, sans quitter Ȥrk. Tu lances un jeu : Ȥrk se fait
 tout petit, endort les onglets inutiles et rend la mémoire à ta partie.
@@ -152,14 +158,14 @@ tout petit, endort les onglets inutiles et rend la mémoire à ta partie.
 
 ## Cinéma, réseaux et île
 
-Une vidéo démarre ? Ȥrk te propose le **mode immersif** : une planète percute la page, la salle s'éteint, il ne reste que
-ton film. Tes messages **WhatsApp, Instagram, TikTok, Snapchat, Discord, Telegram, X et Gmail** arrivent en petite
+Une vidéo démarre ? Ȥrk te propose le **mode cinéma** : le logo s'éteint, la salle apparaît avec ses sièges, et il ne reste
+que ton film. Tes messages **WhatsApp, Instagram, TikTok, Snapchat, Discord, Telegram, X et Gmail** arrivent en petite
 notification, avec la personne, le réseau et un résumé par l'IA. Et l'**île** garde ta musique, tes téléchargements et ton
 minuteur sous la main.
 
 <table>
 <tr>
-<td width="50%"><img src="images/explosion.gif" alt="La planète percute la page et l'explose en morceaux" width="100%" /></td>
+<td width="50%"><img src="images/cinema.jpg" alt="Le mode cinéma : un grand écran dans une salle avec ses sièges" width="100%" /></td>
 <td width="50%"><img src="images/immersif.jpg" alt="Le mode immersif avec une notification Snapchat décrite par l'IA" width="100%" /></td>
 </tr>
 </table>
@@ -210,6 +216,7 @@ La même appli, pensée pour le pouce : l'accueil, Social, les 485 IA, les fonct
 | « Hey Ȥrk », claquement de mains, main levée | ✅ | ❌ | ❌ | ❌ | ❌ |
 | Mode cinéma quand une vidéo démarre | ✅ | ❌ | ❌ | ❌ | ❌ |
 | Bloqueur de pubs et de traqueurs intégré | ✅ | ❌ | traqueurs | ✅ | ✅ |
+| Tes messageries mélangées dans une seule liste | ✅ | ❌ | ❌ | ❌ | ❌ |
 
 <sub>Versions standard, sans extensions, à notre connaissance en décembre 2026.</sub>
 
@@ -218,6 +225,10 @@ marche dans Edge marche dans Ȥrk, sans embarquer une deuxième copie de Chromiu
 
 ## 🔒 Sécurité
 
+<img src="images/antivirus.jpg" alt="La page Antivirus de Ȥrk" width="100%" />
+
+- **Un antivirus compris** : les sites dangereux connus sont arrêtés, chaque téléchargement est vérifié sur ton appareil, et un
+  fichier dangereux part en quarantaine. Aucun antivirus n'arrête tout : garde aussi celui de ton système.
 - **Mots de passe et clés d'IA chiffrés** sur ton appareil (ChaCha20-Poly1305 ; sur Windows, la clé est elle-même
   protégée par ton compte Windows).
 - **Mises à jour signées** : Ȥrk refuse tout fichier qui ne vient pas de Ȥrk Team.
@@ -305,7 +316,7 @@ of Microsoft Edge, so every site that works in Edge works in Ȥrk.
 photo or video behind everything, 22 CSS functions explained and switched on with a tap, 11 themes, « Hey Ȥrk » (or two
 claps, or a raised hand), a directory of 485 AIs, servers with their own page, bots in JavaScript, Python, Rust or plain sentences, a
 developers' page, your own JavaScript or Python inside the browser, end-to-end
-encrypted messages and calls, a gaming hub (Xbox, PlayStation, Epic, Steam, Roblox…), Ȥrk Drop (encrypted sharing with the
+encrypted messages and calls, a games page (Xbox, PlayStation, Epic, Steam, Roblox…), a built-in antivirus, Discord, WhatsApp, Snapchat and Instagram in one list, Ȥrk Drop (encrypted sharing with the
 Ȥrk devices around you), Ȥrk Onde (send a page by sound), a time machine for your tabs, a cinema mode, messages from your
 networks summed up by AI, a dynamic island, an ad and tracker blocker, a reading mode that reads aloud, split screen, zen
 mode, one-click import from Chrome, Edge, Opera GX, Brave, Vivaldi and Firefox, and an encrypted password manager.
