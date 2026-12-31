@@ -6,7 +6,7 @@
 
 **Le navigateur ultra léger, écrit en Rust, que tu changes entièrement.**
 
-### [⬇️ Windows](download/Zrk-Setup-windows-x64.exe?raw=true) · [🐧 Linux](#-linux) · [🍎 Mac](download/Zrk-macOS-universal.dmg?raw=true)
+### [⬇️ Windows](https://github.com/rkfteamdiscord-afk/zrk-browser/releases/latest/download/Zrk-Setup-windows-x64.exe) · [🐧 Linux](#-linux) · [🍎 Mac](https://github.com/rkfteamdiscord-afk/zrk-browser/releases/latest/download/Zrk-macOS-universal.dmg)
 
 <sub>Gratuit · sans compte · se met à jour tout seul · par <a href="https://varhex.com">Ȥrk Team</a></sub>
 
@@ -18,17 +18,21 @@
 
 </div>
 
-## Nouveau dans Ȥrk 0.9
+## Nouveau dans Ȥrk 0.10
 
-- **La page Jeux**, à côté de Recherche et de Social : une arrivée animée, tes potes Ȥrk et Discord avec leur jeu du moment,
-  un test de connexion et un écran de jeu avec des vidéos, des conseils et des quêtes.
-- **L'antivirus Ȥrk** : une pastille verte, orange ou rouge à côté du nom de chaque site, chaque téléchargement vérifié,
-  une quarantaine et une analyse de fichiers.
-- **Discord, WhatsApp, Snapchat et Instagram dans une seule liste**, avec tes serveurs Discord à côté des serveurs Ȥrk.
-- **Ton Robotmoji** : un personnage que tu habilles, pour ton profil et tes stickers.
-- **Un cinéma refait** : le logo s'éteint, la salle apparaît, et l'écran prend presque toute la place.
-- **Les onglets à gauche** d'origine. Tu peux les remettre en haut, avec un aperçu en direct.
-- **Un premier réglage bien plus complet**, et une sécurité renforcée partout.
+- **12 fonds d'écran OLED** : du noir total et des couleurs très fortes, dessinés à la taille exacte de ton écran.
+- **Un booster de couleurs pour les écrans LCD**, avec un petit test pour savoir lequel tu as.
+- **Ton jeu s'affiche avec sa photo** chez tes amis Ȥrk : ils touchent « Rejoindre », ou tu les invites. Tu choisis ce qui
+  se voit, catégorie par catégorie.
+- **Le mode jeu a son animation de lancement**, au choix.
+- **Un premier réglage refait** : Discord d'abord, puis tes réseaux, ton écran et tes jeux.
+- **Beaucoup de corrections** : le bouton Retour marche partout, les recherches partent du premier coup, les profils
+  s'ouvrent depuis les discussions, et les clés Gemini et Groq répondent de nouveau.
+
+<img src="images/oled.jpg" alt="La page d'accueil de Ȥrk avec un anneau de lumière sur un fond noir" width="100%" />
+
+<sub>Dans la 0.9 : la page Jeux, l'antivirus Ȥrk, Discord, WhatsApp, Snapchat et Instagram dans une seule liste, le Robotmoji et
+les onglets à gauche. Sur Mac, la dernière version est la 0.9 : la 0.10 arrive.</sub>
 
 ---
 
@@ -245,7 +249,7 @@ marche dans Edge marche dans Ȥrk, sans embarquer une deuxième copie de Chromiu
 
 ### 🪟 Windows
 
-1. **Télécharge** [`Zrk-Setup-windows-x64.exe`](download/Zrk-Setup-windows-x64.exe?raw=true) (8 Mo).
+1. **Télécharge** [`Zrk-Setup-windows-x64.exe`](https://github.com/rkfteamdiscord-afk/zrk-browser/releases/latest/download/Zrk-Setup-windows-x64.exe) (10 Mo).
 2. **Double-clique** dessus, puis **« Installer »**. Pas besoin des droits administrateur.
 3. Si Windows affiche **« Windows a protégé votre ordinateur »** : **« Informations complémentaires »**, puis
    **« Exécuter quand même »**. Ce message apparaît pour tout nouveau logiciel sans certificat payant.
@@ -257,15 +261,15 @@ s'il manque, l'installeur le télécharge.
 
 | Format | Fichier | Installer |
 |---|---|---|
-| **AppImage** (se met à jour toute seule) | [`Zrk-linux-x86_64.AppImage`](download/Zrk-linux-x86_64.AppImage?raw=true) (88 Mo) | `chmod +x Zrk-linux-x86_64.AppImage` puis double-clic |
-| **.deb** (Ubuntu, Debian, Mint…) | [`Zrk-linux-amd64.deb`](download/Zrk-linux-amd64.deb?raw=true) (10 Mo) | `sudo apt install ./Zrk-linux-amd64.deb` |
-| **.rpm** (Fedora, openSUSE…) | [`Zrk-linux-x86_64.rpm`](download/Zrk-linux-x86_64.rpm?raw=true) (10 Mo) | `sudo dnf install ./Zrk-linux-x86_64.rpm` |
+| **AppImage** (se met à jour toute seule) | [`Zrk-linux-x86_64.AppImage`](https://github.com/rkfteamdiscord-afk/zrk-browser/releases/latest/download/Zrk-linux-x86_64.AppImage) (90 Mo) | `chmod +x Zrk-linux-x86_64.AppImage` puis double-clic |
+| **.deb** (Ubuntu, Debian, Mint…) | [`Zrk-linux-amd64.deb`](https://github.com/rkfteamdiscord-afk/zrk-browser/releases/latest/download/Zrk-linux-amd64.deb) (12 Mo) | `sudo apt install ./Zrk-linux-amd64.deb` |
+| **.rpm** (Fedora, openSUSE…) | [`Zrk-linux-x86_64.rpm`](https://github.com/rkfteamdiscord-afk/zrk-browser/releases/latest/download/Zrk-linux-x86_64.rpm) (12 Mo) | `sudo dnf install ./Zrk-linux-x86_64.rpm` |
 
 **Consoles** : sur une console où tu as installé Linux (64 bits), tu peux tenter l'AppImage. Nous ne l'avons pas encore essayée.
 
 ### 🍎 Mac
 
-1. **Télécharge** [`Zrk-macOS-universal.dmg`](download/Zrk-macOS-universal.dmg?raw=true) (Intel et Apple Silicon).
+1. **Télécharge** [`Zrk-macOS-universal.dmg`](https://github.com/rkfteamdiscord-afk/zrk-browser/releases/latest/download/Zrk-macOS-universal.dmg) (Intel et Apple Silicon).
 2. **Ouvre-le** et glisse **Ȥrk** dans **Applications**.
 3. Au premier lancement, macOS peut dire qu'il ne peut pas vérifier l'app (pas encore de certificat Apple payant) :
    **Réglages Système → Confidentialité et sécurité**, puis **« Ouvrir quand même »** en face de Ȥrk.
@@ -323,9 +327,9 @@ mode, one-click import from Chrome, Edge, Opera GX, Brave, Vivaldi and Firefox, 
 
 **Updates** are signed and put in place by themselves, without closing Ȥrk.
 
-**Install**: Windows: [`Zrk-Setup-windows-x64.exe`](download/Zrk-Setup-windows-x64.exe?raw=true) (if SmartScreen appears:
-*More info* → *Run anyway*). Linux: the [AppImage](download/Zrk-linux-x86_64.AppImage?raw=true),
-[.deb](download/Zrk-linux-amd64.deb?raw=true) or [.rpm](download/Zrk-linux-x86_64.rpm?raw=true). Mac: the
-[disk image](download/Zrk-macOS-universal.dmg?raw=true). Coming soon to iPhone and Android.
+**Install**: Windows: [`Zrk-Setup-windows-x64.exe`](https://github.com/rkfteamdiscord-afk/zrk-browser/releases/latest/download/Zrk-Setup-windows-x64.exe) (if SmartScreen appears:
+*More info* → *Run anyway*). Linux: the [AppImage](https://github.com/rkfteamdiscord-afk/zrk-browser/releases/latest/download/Zrk-linux-x86_64.AppImage),
+[.deb](https://github.com/rkfteamdiscord-afk/zrk-browser/releases/latest/download/Zrk-linux-amd64.deb) or [.rpm](https://github.com/rkfteamdiscord-afk/zrk-browser/releases/latest/download/Zrk-linux-x86_64.rpm). Mac: the
+[disk image](https://github.com/rkfteamdiscord-afk/zrk-browser/releases/latest/download/Zrk-macOS-universal.dmg). Coming soon to iPhone and Android.
 
 </details>
