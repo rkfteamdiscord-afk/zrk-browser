@@ -48,11 +48,12 @@ jobs:
           function Lancer($nom) {
             Get-Process msedgewebview2 -ErrorAction SilentlyContinue | Stop-Process -Force -ErrorAction SilentlyContinue
             Start-Process $exe
-            Start-Sleep 30
+            # L'animation de lancement, puis l'app une fois posée.
+            foreach ($t in 2, 3, 25) { Start-Sleep $t; try { Voir "$nom-$t" } catch { Write-Host "pas de capture : $_" } }
             $app = @(Get-Process zrk -ErrorAction SilentlyContinue).Count
             $page = @(Get-Process msedgewebview2 -ErrorAction SilentlyContinue).Count
-            try { Voir $nom } catch { Write-Host "pas de capture : $_" }
-            Write-Host "$nom : version $((Get-Item $exe).VersionInfo.ProductVersion), Ȥrk ouvert : $app, moteur de page : $page"
+            $mo = [int]((Get-Process zrk, msedgewebview2 -ErrorAction SilentlyContinue | Measure-Object PrivateMemorySize64 -Sum).Sum / 1MB)
+            Write-Host "$nom : version $((Get-Item $exe).VersionInfo.ProductVersion), Ȥrk ouvert : $app, moteur de page : $page, mémoire : $mo Mo"
             Get-Process zrk, msedgewebview2 -ErrorAction SilentlyContinue | Stop-Process -Force -ErrorAction SilentlyContinue
             Start-Sleep 3
             return ($app -gt 0) -and ($page -gt 0)
@@ -78,3 +79,19 @@ jobs:
           name: vues-windows
           path: vues
           if-no-files-found: ignore
+      - name: Les captures, lisibles dans le journal
+        if: always()
+        shell: pwsh
+        run: |
+          Add-Type -AssemblyName System.Drawing
+          foreach ($f in Get-ChildItem vues\*.png -ErrorAction SilentlyContinue) {
+            $i = [System.Drawing.Image]::FromFile($f.FullName)
+            $l = [Math]::Min(1280, $i.Width); $h = [int]($i.Height * $l / $i.Width)
+            $p = New-Object System.Drawing.Bitmap $i, $l, $h
+            $m = New-Object System.IO.MemoryStream
+            $p.Save($m, [System.Drawing.Imaging.ImageFormat]::Jpeg)
+            $t = [Convert]::ToBase64String($m.ToArray())
+            Write-Host "::group::$($f.BaseName) ($($i.Width) x $($i.Height))"
+            for ($n = 0; $n -lt $t.Length; $n += 900) { Write-Host "VUE $($f.BaseName) $($t.Substring($n, [Math]::Min(900, $t.Length - $n)))" }
+            Write-Host "::endgroup::"
+          }
