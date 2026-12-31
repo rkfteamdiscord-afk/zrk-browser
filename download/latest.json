@@ -1,23 +1,15 @@
 {
-  "version": "0.9.0",
-  "notes": "Ȥrk 0.9.0 : la page Jeux, l'antivirus Ȥrk, Discord, WhatsApp, Snapchat et Instagram dans une seule liste, les onglets à gauche, un cinéma refait et une sécurité renforcée.",
-  "pub_date": "2026-12-24T17:56:25Z",
+  "version": "0.10.0",
+  "notes": "Ȥrk 0.10.0 : 12 fonds d'écran OLED, un booster de couleurs pour les écrans LCD, ton jeu avec sa photo chez tes amis, l'animation du mode jeu, et beaucoup de corrections.",
+  "pub_date": "2026-12-31T16:45:26Z",
   "platforms": {
-    "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURldyN1htR2hqTGtBNEduVkx0RlVoTVZzd25jUjJmUER5R1A4NDZUNm1RcmRpUUNydllZN0Q3SytkMCtTS1RGa3NxWTRNVk1Fd01BekRQdFVMTmozMXd0TEMveEIrelFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTM0Mzc0CWZpbGU6WnJrXzAuOS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjkuMApNMHBNZmtpVlprRE02dVhZTlNDUkVYZVBYcno5N0lKU0FYdUVUTStyV3hrRmpwRVZkdDBkbDVuQkhzZklrUzJZb2J2eHpoSUMrdVpGTEFSVGVSb2tBZz09Cg==",
-      "url": "https://github.com/rkfteamdiscord-afk/zrk-browser/releases/download/zrk-v0.9.0/Zrk-windows-x64-update.exe"
-    },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURldyN1htR2hqTHBGUE5uRytTUnBML2dLUjM0RUF0b1ozZ05TQmdlZEdRVWRoTExwSlhJdjJFT3FBaXBuWjdZb1l4Z3NTK2RZbEg0dDFCZWppU2pyU3dlTFhXNG1Gbmc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTM0NTY0CWZpbGU6WnJrXzAuOS4wX2FtZDY0LkFwcEltYWdlCXZlcnNpb246MC45LjAKK0hSb1hmdWticktSMzE3bE5WMDVTTENNcVdWWGREL1NqV1JvcXN1cnRRMEZ3Qms2dHFyWnlBN04vcHpTQXlEbHNaSG1iNTEzUUtTRS9iLy9WMUMrQ3c9PQo=",
-      "url": "https://github.com/rkfteamdiscord-afk/zrk-browser/releases/download/zrk-v0.9.0/Zrk-linux-x86_64.AppImage"
+      "signature": "",
+      "url": "https://github.com/rkfteamdiscord-afk/zrk-browser/releases/download/zrk-v0.10.0/Zrk-linux-x86_64.AppImage"
     },
-    "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURldyN1htR2hqTHZIa1l6cG9icW5qYTZmYnRTcndXd0x6Nmxnc0JkTUZnWXcrNk5MVmJidUxjb0xsWXlFQ2pDSStZRUFOelB4czFjT3VHaTVmMy9hTUhhRUVUL1hYblFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTQ4NjQ1CWZpbGU6WnJrLW1hY09TLXVuaXZlcnNhbC5hcHAudGFyLmd6CngreS9FNDFnclpjTVRBY05mb2FvM2tLQ1A2WXRUQnZyRjNUZHNsQ1ZiZEo3aG1tSURPRzQwWkhJdEF1c3d1YXFnMzI4T1RyNVhISmhFR2VSWmFmSUN3PT0K",
-      "url": "https://github.com/rkfteamdiscord-afk/zrk-browser/releases/download/zrk-v0.9.0/Zrk-macOS-universal.app.tar.gz"
-    },
-    "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURldyN1htR2hqTHZIa1l6cG9icW5qYTZmYnRTcndXd0x6Nmxnc0JkTUZnWXcrNk5MVmJidUxjb0xsWXlFQ2pDSStZRUFOelB4czFjT3VHaTVmMy9hTUhhRUVUL1hYblFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTQ4NjQ1CWZpbGU6WnJrLW1hY09TLXVuaXZlcnNhbC5hcHAudGFyLmd6CngreS9FNDFnclpjTVRBY05mb2FvM2tLQ1A2WXRUQnZyRjNUZHNsQ1ZiZEo3aG1tSURPRzQwWkhJdEF1c3d1YXFnMzI4T1RyNVhISmhFR2VSWmFmSUN3PT0K",
-      "url": "https://github.com/rkfteamdiscord-afk/zrk-browser/releases/download/zrk-v0.9.0/Zrk-macOS-universal.app.tar.gz"
+    "windows-x86_64": {
+      "signature": "",
+      "url": "https://github.com/rkfteamdiscord-afk/zrk-browser/releases/download/zrk-v0.10.0/Zrk-windows-x64-update.exe"
     }
   }
 }

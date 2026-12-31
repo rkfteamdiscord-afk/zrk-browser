@@ -18,6 +18,30 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      # The signing key lives only in the secrets of this repository (Settings, Secrets and variables, Actions). A file already
+      # signed elsewhere is left as it is. Without the key, the next step stops everything.
+      - name: Sign what is not signed yet
+        env:
+          KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
+          PASSWORD: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
+          PUBKEY: RWTFWr7XmGhjLssBpa1xyU3CYGO9NJ5xTSUhIs3JLZOmTv0JarfQECw/
+        run: |
+          sudo apt-get install -y -q minisign >/dev/null
+          if [ -z "$KEY" ]; then echo "::warning::TAURI_SIGNING_PRIVATE_KEY is not in the secrets of this repository"; exit 0; fi
+          umask 077; K="$RUNNER_TEMP/update.key"; trap 'rm -f "$K"' EXIT
+          case "$KEY" in untrusted*) printf '%s\n' "$KEY" > "$K" ;; *) printf %s "$KEY" | tr -d '[:space:]' | base64 -d > "$K" ;; esac
+          V=$(jq -r .version download/latest.json)
+          for P in $(jq -r '.platforms | keys[]' download/latest.json); do
+            U=$(jq -r --arg p "$P" '.platforms[$p].url' download/latest.json); F="download/${U##*/}"
+            jq -r --arg p "$P" '.platforms[$p].signature' download/latest.json | base64 -d > /tmp/one.minisig
+            if ! minisign -V -P "$PUBKEY" -x /tmp/one.minisig -m "$F" >/dev/null 2>&1; then
+              printf '%s\n' "$PASSWORD" | minisign -S -s "$K" -m "$F" -x /tmp/one.minisig -t "$(printf 'timestamp:%s\tfile:%s\tversion:%s' "$(date +%s)" "${F##*/}" "$V")" >/dev/null
+              echo "$P: ${F##*/} signed"
+            fi
+            base64 -w0 < /tmp/one.minisig > "$F.sig"; chmod 644 "$F.sig"
+            jq --arg p "$P" --rawfile s "$F.sig" '.platforms[$p].signature = $s' download/latest.json > /tmp/latest.json
+            cat /tmp/latest.json > download/latest.json
+          done
       # A file that does not match its signature would be refused by every installed copy: nothing is published then.
       - name: Every update matches its signature
         env:
