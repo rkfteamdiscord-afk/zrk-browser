@@ -6,7 +6,7 @@
 
 **Le navigateur ultra léger, écrit en Rust, que tu changes entièrement.**
 
-### [⬇️ Windows](https://github.com/rkfteamdiscord-afk/zrk-browser/releases/latest/download/Zrk-Setup-windows-x64.exe) · [🐧 Linux](#-linux) · [🍎 Mac](https://github.com/rkfteamdiscord-afk/zrk-browser/releases/latest/download/Zrk-macOS-universal.dmg)
+### [⬇️ Windows](download/Zrk-Setup-windows-x64.exe?raw=true) · [🐧 Linux](#-linux) · [🍎 Mac](download/Zrk-macOS-universal.dmg?raw=true)
 
 <sub>Gratuit · sans compte · se met à jour tout seul · par <a href="https://varhex.com">Ȥrk Team</a></sub>
 
@@ -249,7 +249,7 @@ marche dans Edge marche dans Ȥrk, sans embarquer une deuxième copie de Chromiu
 
 ### 🪟 Windows
 
-1. **Télécharge** [`Zrk-Setup-windows-x64.exe`](https://github.com/rkfteamdiscord-afk/zrk-browser/releases/latest/download/Zrk-Setup-windows-x64.exe) (10 Mo).
+1. **Télécharge** [`Zrk-Setup-windows-x64.exe`](download/Zrk-Setup-windows-x64.exe?raw=true) (10 Mo).
 2. **Double-clique** dessus, puis **« Installer »**. Pas besoin des droits administrateur.
 3. Si Windows affiche **« Windows a protégé votre ordinateur »** : **« Informations complémentaires »**, puis
    **« Exécuter quand même »**. Ce message apparaît pour tout nouveau logiciel sans certificat payant.
@@ -261,15 +261,15 @@ s'il manque, l'installeur le télécharge.
 
 | Format | Fichier | Installer |
 |---|---|---|
-| **AppImage** (se met à jour toute seule) | [`Zrk-linux-x86_64.AppImage`](https://github.com/rkfteamdiscord-afk/zrk-browser/releases/latest/download/Zrk-linux-x86_64.AppImage) (90 Mo) | `chmod +x Zrk-linux-x86_64.AppImage` puis double-clic |
-| **.deb** (Ubuntu, Debian, Mint…) | [`Zrk-linux-amd64.deb`](https://github.com/rkfteamdiscord-afk/zrk-browser/releases/latest/download/Zrk-linux-amd64.deb) (12 Mo) | `sudo apt install ./Zrk-linux-amd64.deb` |
-| **.rpm** (Fedora, openSUSE…) | [`Zrk-linux-x86_64.rpm`](https://github.com/rkfteamdiscord-afk/zrk-browser/releases/latest/download/Zrk-linux-x86_64.rpm) (12 Mo) | `sudo dnf install ./Zrk-linux-x86_64.rpm` |
+| **AppImage** (se met à jour toute seule) | [`Zrk-linux-x86_64.AppImage`](download/Zrk-linux-x86_64.AppImage?raw=true) (90 Mo) | `chmod +x Zrk-linux-x86_64.AppImage` puis double-clic |
+| **.deb** (Ubuntu, Debian, Mint…) | [`Zrk-linux-amd64.deb`](download/Zrk-linux-amd64.deb?raw=true) (12 Mo) | `sudo apt install ./Zrk-linux-amd64.deb` |
+| **.rpm** (Fedora, openSUSE…) | [`Zrk-linux-x86_64.rpm`](download/Zrk-linux-x86_64.rpm?raw=true) (12 Mo) | `sudo dnf install ./Zrk-linux-x86_64.rpm` |
 
 **Consoles** : sur une console où tu as installé Linux (64 bits), tu peux tenter l'AppImage. Nous ne l'avons pas encore essayée.
 
 ### 🍎 Mac
 
-1. **Télécharge** [`Zrk-macOS-universal.dmg`](https://github.com/rkfteamdiscord-afk/zrk-browser/releases/latest/download/Zrk-macOS-universal.dmg) (Intel et Apple Silicon).
+1. **Télécharge** [`Zrk-macOS-universal.dmg`](download/Zrk-macOS-universal.dmg?raw=true) (Intel et Apple Silicon).
 2. **Ouvre-le** et glisse **Ȥrk** dans **Applications**.
 3. Au premier lancement, macOS peut dire qu'il ne peut pas vérifier l'app (pas encore de certificat Apple payant) :
    **Réglages Système → Confidentialité et sécurité**, puis **« Ouvrir quand même »** en face de Ȥrk.
@@ -327,9 +327,9 @@ mode, one-click import from Chrome, Edge, Opera GX, Brave, Vivaldi and Firefox, 
 
 **Updates** are signed and put in place by themselves, without closing Ȥrk.
 
-**Install**: Windows: [`Zrk-Setup-windows-x64.exe`](https://github.com/rkfteamdiscord-afk/zrk-browser/releases/latest/download/Zrk-Setup-windows-x64.exe) (if SmartScreen appears:
-*More info* → *Run anyway*). Linux: the [AppImage](https://github.com/rkfteamdiscord-afk/zrk-browser/releases/latest/download/Zrk-linux-x86_64.AppImage),
-[.deb](https://github.com/rkfteamdiscord-afk/zrk-browser/releases/latest/download/Zrk-linux-amd64.deb) or [.rpm](https://github.com/rkfteamdiscord-afk/zrk-browser/releases/latest/download/Zrk-linux-x86_64.rpm). Mac: the
-[disk image](https://github.com/rkfteamdiscord-afk/zrk-browser/releases/latest/download/Zrk-macOS-universal.dmg). Coming soon to iPhone and Android.
+**Install**: Windows: [`Zrk-Setup-windows-x64.exe`](download/Zrk-Setup-windows-x64.exe?raw=true) (if SmartScreen appears:
+*More info* → *Run anyway*). Linux: the [AppImage](download/Zrk-linux-x86_64.AppImage?raw=true),
+[.deb](download/Zrk-linux-amd64.deb?raw=true) or [.rpm](download/Zrk-linux-x86_64.rpm?raw=true). Mac: the
+[disk image](download/Zrk-macOS-universal.dmg?raw=true). Coming soon to iPhone and Android.
 
 </details>

@@ -1,0 +1,80 @@
+# Essaie la mise à jour sur un vrai Windows, comme chez les gens : la version déjà publiée est installée et lancée, puis la
+# nouvelle est posée par-dessus et lancée à son tour. Les deux captures d'écran sont gardées avec le résultat.
+# « Publier la version » attend cet essai : si la nouvelle version ne s'ouvre pas, rien ne part.
+name: Essai sur Windows
+on:
+  workflow_call:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["download/Zrk-Setup-windows-x64.exe", ".github/workflows/essai-windows.yml"]
+permissions:
+  contents: read
+jobs:
+  essai:
+    # Dépôt privé : pas de machine Windows gratuite, donc pas d'essai (et pas de publication).
+    if: ${{ !github.event.repository.private }}
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            /download/Zrk-Setup-windows-x64.exe
+            /download/Zrk-windows-x64-update.exe
+          sparse-checkout-cone-mode: false
+      - name: L'installateur et la mise à jour sont le même fichier
+        shell: pwsh
+        run: |
+          $a = (Get-FileHash download/Zrk-Setup-windows-x64.exe).Hash; $b = (Get-FileHash download/Zrk-windows-x64-update.exe).Hash
+          if ($a -ne $b) { throw "Zrk-Setup-windows-x64.exe et Zrk-windows-x64-update.exe sont différents" }
+      - name: La version publiée, puis la nouvelle par-dessus
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          New-Item -ItemType Directory -Force vues, avant | Out-Null
+          Add-Type -AssemblyName System.Windows.Forms, System.Drawing
+          $exe = "$env:LOCALAPPDATA\Zrk\zrk.exe"
+
+          function Voir($nom) {
+            $r = [System.Windows.Forms.Screen]::PrimaryScreen.Bounds
+            $i = New-Object System.Drawing.Bitmap $r.Width, $r.Height
+            $g = [System.Drawing.Graphics]::FromImage($i)
+            $g.CopyFromScreen($r.Location, [System.Drawing.Point]::Empty, $r.Size)
+            $i.Save("$PWD\vues\$nom.png"); $g.Dispose(); $i.Dispose()
+          }
+
+          function Lancer($nom) {
+            Get-Process msedgewebview2 -ErrorAction SilentlyContinue | Stop-Process -Force -ErrorAction SilentlyContinue
+            Start-Process $exe
+            Start-Sleep 30
+            $app = @(Get-Process zrk -ErrorAction SilentlyContinue).Count
+            $page = @(Get-Process msedgewebview2 -ErrorAction SilentlyContinue).Count
+            try { Voir $nom } catch { Write-Host "pas de capture : $_" }
+            Write-Host "$nom : version $((Get-Item $exe).VersionInfo.ProductVersion), Ȥrk ouvert : $app, moteur de page : $page"
+            Get-Process zrk, msedgewebview2 -ErrorAction SilentlyContinue | Stop-Process -Force -ErrorAction SilentlyContinue
+            Start-Sleep 3
+            return ($app -gt 0) -and ($page -gt 0)
+          }
+
+          gh release download --repo $env:GITHUB_REPOSITORY --pattern Zrk-Setup-windows-x64.exe --dir avant
+          Start-Process -Wait avant\Zrk-Setup-windows-x64.exe -ArgumentList "/S"
+          if (!(Test-Path $exe)) { throw "La version publiée ne s'installe pas sur cette machine : essai impossible" }
+          $ok1 = Lancer "1-version-publiee"
+
+          Start-Process -Wait download\Zrk-windows-x64-update.exe -ArgumentList "/S", "/UPDATE"
+          $attendu = (Get-Item download\Zrk-windows-x64-update.exe).VersionInfo.ProductVersion
+          $pose = (Get-Item $exe).VersionInfo.ProductVersion
+          if ($pose -ne $attendu) { throw "Version posée : $pose, attendue : $attendu" }
+          $ok2 = Lancer "2-nouvelle-version"
+
+          if ($ok2) { Write-Host "La nouvelle version s'ouvre." }
+          elseif ($ok1) { throw "La nouvelle version ne s'ouvre pas, alors que la version publiée s'ouvre" }
+          else { throw "Aucune des deux versions ne s'ouvre sur cette machine : essai impossible" }
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: vues-windows
+          path: vues
+          if-no-files-found: ignore

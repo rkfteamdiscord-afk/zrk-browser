@@ -1,5 +1,6 @@
 # Publishes the files of download/ as a GitHub release, so every installed Ȥrk updates itself.
-# Runs when download/latest.json changes (a new version), or by hand from the Actions tab.
+# Runs when download/latest.json changes (a new version), or by hand from the Actions tab. Steps: the new version starts on a
+# real Windows, every file matches its signature, then the release is made.
 name: Publier la version
 on:
   push:
@@ -9,10 +10,28 @@ on:
 permissions:
   contents: write
 jobs:
+  # Nothing is published before the new version has started on a real Windows.
+  essai:
+    uses: ./.github/workflows/essai-windows.yml
   release:
+    needs: essai
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      # A file that does not match its signature would be refused by every installed copy: nothing is published then.
+      - name: Every update matches its signature
+        env:
+          PUBKEY: RWTFWr7XmGhjLssBpa1xyU3CYGO9NJ5xTSUhIs3JLZOmTv0JarfQECw/
+        run: |
+          sudo apt-get install -y -q minisign >/dev/null
+          V=$(jq -r .version download/latest.json)
+          for P in $(jq -r '.platforms | keys[]' download/latest.json); do
+            U=$(jq -r --arg p "$P" '.platforms[$p].url' download/latest.json)
+            case "$U" in */download/zrk-v"$V"/*) ;; *) echo "$P: $U is not a file of version $V"; exit 1 ;; esac
+            jq -r --arg p "$P" '.platforms[$p].signature' download/latest.json | base64 -d > /tmp/update.minisig
+            echo "$P: ${U##*/}"
+            minisign -V -P "$PUBKEY" -x /tmp/update.minisig -m "download/${U##*/}"
+          done
       - name: Release zrk-v<version> with every file of download/
         env:
           GH_TOKEN: ${{ github.token }}
